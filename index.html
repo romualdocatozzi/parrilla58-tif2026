@@ -300,7 +300,7 @@
   };
 
   function escaparRegex(str) {
-    return str.replace(/[.*+?^${}()|[\]\]/g, "\$&");
+    return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   }
 
   function resolverCor(valorRaw) {
@@ -311,14 +311,14 @@
 
   function limparTextoBase(texto) {
     return texto
-      .replace(/\([<>._[\]()#+-])/g, "$1")
+      .replace(/\\([<>._[\]()#+-])/g, "$1")
       .replace(/\*([^*]+)\*/g, "$1");
   }
 
   function extrairSecoes(texto) {
     const secoes = [];
     const padrao = SECOES_VALIDAS.map(escaparRegex).join("|");
-    const regexSecao = new RegExp(`<(${padrao})>([\s\S]*?)<\/\1>`, "gi");
+    const regexSecao = new RegExp("<(" + padrao + ")>([\\s\\S]*?)<\\/\\1>", "gi");
     let m;
 
     while ((m = regexSecao.exec(texto)) !== null) {
@@ -373,7 +373,7 @@
 
   function renderizarConteudo(container, texto, tituloSecao, estado = { alinhamento: null, recuoLinha1: false, recuoSemLinha1: false }) {
     const padraoFmt = TAGS_FORMATACAO.map(escaparRegex).join("|");
-    const regexSub = new RegExp(`<(${padraoFmt})>([\s\S]*?)<\/\1>`, "gi");
+    const regexSub = new RegExp("<(" + padraoFmt + ")>([\\s\\S]*?)<\\/\\1>", "gi");
     let ultimo = 0;
     let m;
 
@@ -430,11 +430,9 @@
 
   function renderizarLinhas(container, texto, tituloSecao, estado) {
     const padraoTodasTags = [...SECOES_VALIDAS, ...TAGS_FORMATACAO].map(escaparRegex).join("|");
-    const regexLimpezaTags = new RegExp(`</?(?:${padraoTodasTags})>`, "gi");
+    const regexLimpezaTags = new RegExp("<\\/?(?:" + padraoTodasTags + ")>", "gi");
 
-    texto.split(/
-?
-/).forEach(raw => {
+    texto.split(/\r?\n/).forEach(raw => {
       let linha = raw.replace(regexLimpezaTags, "").trim();
       if (!linha) return;
 
@@ -445,7 +443,7 @@
 
         const img = document.createElement("img");
         const caminhoRelativo = arquivoImg.replace(/^\.?\//, "");
-        img.src = `./${encodeURI(caminhoRelativo)}`;
+        img.src = "./" + encodeURI(caminhoRelativo);
         img.alt = caminhoRelativo;
         img.loading = "lazy";
 
@@ -480,7 +478,7 @@
         }
       }
 
-      if (/^(Figura|Tabela|Fonte)/i.test(linha)) {
+      if (/^(Figura|Tabela|Fonte)\b/i.test(linha)) {
         const p = document.createElement("p");
         p.className = "legenda";
         p.textContent = linha;
@@ -491,7 +489,7 @@
       if (estado.recuoSemLinha1 && linha.includes(":")) {
         const idxDoisPontos = linha.indexOf(":");
         const prefixo = linha.slice(0, idxDoisPontos + 1).trim();
-        const descricao = linha.slice(idxDoisPontos + 1).replace(/^[	\s]+/, "").trim();
+        const descricao = linha.slice(idxDoisPontos + 1).replace(/^[\t\s]+/, "").trim();
 
         const grade = obterOuCriarGradeAbreviacoes(container);
 
@@ -587,10 +585,10 @@
     `;
 
     try {
-      const urlComCacheBust = `${CAMINHO_TXT}?v=${Date.now()}`;
+      const urlComCacheBust = CAMINHO_TXT + "?v=" + Date.now();
       const resposta = await fetch(urlComCacheBust, { cache: "no-store" });
       if (!resposta.ok) {
-        throw new Error(`HTTP ${resposta.status}`);
+        throw new Error("HTTP " + resposta.status);
       }
       const texto = await resposta.text();
       renderizarDocumento(texto);
