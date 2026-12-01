@@ -555,8 +555,7 @@
     const leitor = document.getElementById("leitor");
     leitor.innerHTML = "";
 
-    const linhas = texto.split(/?
-/);
+    const linhas = texto.split(/\r?\n/);
     const secoes = [];
     let secaoAtual = null;
 
