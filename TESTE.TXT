@@ -1,4 +1,4 @@
-<CAPA><COR, FUNDO=cinza_escuro, TEXTO=branco, FUNDO_VERTICAL=cinza_escuro2, TEXTO_VERTICAL=cinza_escuro2>
+<CAPA><COR, FUNDO=cinza_escuro, TEXTO=branco, FUNDO_VERTICAL=cinza_escuro2, TEXTO_VERTICAL=cinza_claro>
 <CENTRALIZAR>
 <IMAGEM: LOGO_IGA_BRANCO.SVG>
 LUZIMAR PEREIRA DE SOUZA
