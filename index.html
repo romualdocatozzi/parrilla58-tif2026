@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TIF 2026 - Parrilla 58</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: #dcdcdc;
+  }
+  .pagina {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+  }
+
+  /* Cabeçalho fixo */
+  header {
+    background: #141414;
+    color: #f0f0f0;
+    padding: 10px 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid #333;
+  }
+  .cabecalho-titulos {
+    font-size: 13px;
+    line-height: 1.4;
+    letter-spacing: 0.4px;
+  }
+  .cabecalho-titulos strong {
+    display: block;
+    font-size: 14px;
+    color: #fff;
+  }
+
+  /* Área central rolável */
+  #leitor {
+    flex: 1;
+    overflow-y: auto;
+    background: #e2e2e2;
+  }
+
+  /* Estrutura de seção com faixa lateral vertical */
+  .secao-bloco {
+    display: flex;
+    align-items: stretch;
+    border-bottom: 1px solid #bbb;
+    min-height: 260px;
+  }
+  .faixa-lateral {
+    width: 38px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 24px 0 16px 0;
+    user-select: none;
+  }
+  .rotulo-vertical {
+    position: sticky;
+    top: 24px;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .conteudo-secao {
+    flex: 1;
+    padding: 34px 40px;
+    max-width: 840px;
+    margin: 0 auto;
+    line-height: 1.65;
+  }
+
+  /* Alinhamentos e recuos */
+  .alinhar-centro {
+    text-align: center;
+    margin-bottom: 14px;
+  }
+  .alinhar-centro p,
+  .alinhar-centro div {
+    text-align: center;
+    margin: 0 0 6px 0;
+  }
+  .alinhar-justificado {
+    text-align: justify;
+    margin: 0 auto 14px auto;
+  }
+  .secao-folha-rosto .alinhar-justificado {
+    max-width: 520px;
+    font-size: 13.5px;
+    margin-top: 18px;
+    margin-bottom: 18px;
+  }
+  .alinhar-direita {
+    text-align: right;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  .alinhar-esquerda {
+    text-align: left;
+  }
+
+  /* Imagens incorporadas */
+  .bloco-imagem {
+    margin: 14px auto;
+    text-align: center;
+  }
+  .bloco-imagem img {
+    max-width: 100%;
+    height: auto;
+    max-height: 460px;
+    border-radius: 6px;
+    display: inline-block;
+  }
+  .secao-capa .bloco-imagem img {
+    max-height: 130px;
+    border-radius: 0;
+    margin-bottom: 10px;
+  }
+
+  /* <LINHA1_RECUO>: recuo de 32px apenas na 1ª linha */
+  .linha1-recuo,
+  .linha1-recuo p,
+  .linha1-recuo div,
+  p.recuado-linha1 {
+    text-indent: 32px;
+  }
+
+  /* <RECUO_LINHA1-> sem ":" -> recuo deslocado padrão de 32px */
+  p.recuado-sem-linha1 {
+    padding-left: 32px;
+    text-indent: -32px;
+  }
+
+  /* <RECUO_LINHA1-> com ":" -> Grade automática alinhada pela maior sigla */
+  .grade-abreviacoes {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    column-gap: 16px;
+    row-gap: 8px;
+    align-items: start;
+    font-size: 14.5px;
+    line-height: 1.55;
+    margin: 0 0 12px 0;
+    text-align: left;
+  }
+  .prefixo-abreviacao {
+    white-space: nowrap;
+    text-align: left;
+  }
+  .descricao-abreviacao {
+    text-align: left;
+  }
+
+  /* Caixa da Ficha Catalográfica */
+  .caixa-cip {
+    border: 1.5px solid #333;
+    border-radius: 10px;
+    background: #f4f4f4;
+    padding: 20px 24px;
+    max-width: 580px;
+    margin: 0 auto;
+    font-size: 13px;
+    text-align: justify;
+    color: #141414;
+  }
+
+  /* Títulos, parágrafos e sumário */
+  h1.titulo-sec {
+    font-size: 20px;
+    text-align: left;
+    margin: 24px 0 12px 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 6px;
+  }
+  h2.subtitulo-sec {
+    font-size: 16px;
+    text-align: left;
+    margin: 18px 0 10px 0;
+    opacity: 0.92;
+  }
+  p.item-texto {
+    font-size: 14.5px;
+    margin: 0 0 11px 0;
+  }
+  .linha-sumario {
+    margin: 0 0 6px 0;
+    font-size: 14px;
+    text-align: left;
+  }
+  .linha-sumario.sub {
+    padding-left: 20px;
+  }
+  .legenda {
+    font-size: 12.5px;
+    text-align: center;
+    opacity: 0.78;
+    margin: 4px 0 16px 0;
+  }
+
+  /* Rodapé fixo */
+  footer {
+    background: #2b2b2b;
+    color: #ccc;
+    font-size: 11.5px;
+    padding: 7px 20px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 600px) {
+    .faixa-lateral { width: 26px; padding: 18px 0 12px 0; }
+    .rotulo-vertical { top: 18px; font-size: 9px; letter-spacing: 2px; }
+    .conteudo-secao { padding: 20px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <header>
+    <div class="cabecalho-titulos">
+      <strong>TIF 2026 - ROMUALDO CATOZZI</strong>
+      PROJETO: PARRILLA 58 - HAMBURGUERIA PREMIUM
+    </div>
+  </header>
+
+  <main id="leitor">
+    <div class="secao-bloco">
+      <div class="faixa-lateral" style="background:#8c8c8c;color:#fff;">
+        <span class="rotulo-vertical">CARREGANDO</span>
+      </div>
+      <div class="conteudo-secao alinhar-centro">
+        <p>Carregando <strong>TESTE.txt</strong>...</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Autor: ROMUALDO CATOZZI - Turma: M8 - Curso: Gastronomia - IGA 2026
+  </footer>
+</div>
+
+<script>
+  const CAMINHO_TXT = "./TESTE.TXT";
+
+  const SECOES_VALIDAS = [
+    "CAPA",
+    "FOLHA_DE_ROSTO",
+    "FOLHA DE ROSTO",
+    "FICHA_CATALOGRÁFICA",
+    "FICHA CATALOGRÁFICA",
+    "FOLHA_DE_APROVAÇÃO",
+    "FOLHA DE APROVAÇÃO",
+    "DEDICATÓRIA",
+    "AGRADECIMENTOS",
+    "RESUMO",
+    "ABSTRACT",
+    "ABREVIATURA_E_SIGLAS",
+    "ABREVIATURA E SIGLAS",
+    "ABREVIATURAS E SIGLAS",
+    "SUMÁRIO",
+    "CONTEÚDO_TEXTUAIS",
+    "CONTEÚDO TEXTUAIS",
+    "GLOSSÁRIO",
+    "ANVERSO_CAPA",
+    "ANVERSO CAPA"
+  ];
+
+  const TAGS_FORMATACAO = [
+    "ESQUERDA",
+    "DIREITA",
+    "JUSTIFICAR",
+    "CENTRALIZAR",
+    "LINHA1_RECUO",
+    "RECUO_LINHA1-"
+  ];
+
+  const MAPA_CORES = {
+    branco: "#ffffff",
+    preto: "#141414",
+    cinza_claro: "#d6d6d6",
+    cinza_medio: "#8c8c8c",
+    cinza_escuro: "#242424",
+    cinza_escuro2: "#181818",
+    cinza_escuro3: "#3a3a3a",
+    cinza_escuro4: "#9e9e9e"
+  };
+
+  function escaparRegex(str) {
+    return str.replace(/[.*+?^${}()|[\]\]/g, "\$&");
+  }
+
+  function resolverCor(valorRaw) {
+    if (!valorRaw) return "";
+    const chave = valorRaw.trim().toLowerCase();
+    return MAPA_CORES[chave] || valorRaw.trim();
+  }
+
+  function limparTextoBase(texto) {
+    return texto
+      .replace(/\([<>._[\]()#+-])/g, "$1")
+      .replace(/\*([^*]+)\*/g, "$1");
+  }
+
+  function extrairSecoes(texto) {
+    const secoes = [];
+    const padrao = SECOES_VALIDAS.map(escaparRegex).join("|");
+    const regexSecao = new RegExp(`<(${padrao})>([\s\S]*?)<\/\1>`, "gi");
+    let m;
+
+    while ((m = regexSecao.exec(texto)) !== null) {
+      const nomeOriginal = m[1].trim().toUpperCase();
+      const tituloExibicao = nomeOriginal.replace(/_/g, " ");
+      const corpo = m[2].trim();
+      secoes.push({ nomeOriginal, titulo: tituloExibicao, corpo });
+    }
+
+    return secoes;
+  }
+
+  function aplicarCorDaSecao(corpo, section, faixa, miolo, tituloSecao) {
+    if (tituloSecao === "CAPA" || tituloSecao === "ANVERSO CAPA") {
+      section.style.backgroundColor = MAPA_CORES.cinza_escuro;
+      miolo.style.color = MAPA_CORES.branco;
+      faixa.style.backgroundColor = MAPA_CORES.cinza_escuro2;
+      faixa.style.color = MAPA_CORES.cinza_escuro4;
+    } else {
+      section.style.backgroundColor = MAPA_CORES.branco;
+      miolo.style.color = MAPA_CORES.preto;
+      faixa.style.backgroundColor = MAPA_CORES.cinza_claro;
+      faixa.style.color = MAPA_CORES.cinza_escuro4;
+    }
+
+    const matchCor = corpo.match(/<COR\s*,([^>]+)>/i);
+    if (matchCor) {
+      matchCor[1].split(",").forEach(item => {
+        const partes = item.split("=");
+        if (partes.length < 2) return;
+        const chave = partes[0].trim().toUpperCase();
+        const cor = resolverCor(partes.slice(1).join("="));
+        if (!cor) return;
+
+        if (chave === "FUNDO") section.style.backgroundColor = cor;
+        else if (chave === "TEXTO") miolo.style.color = cor;
+        else if (chave === "FUNDO_VERTICAL") faixa.style.backgroundColor = cor;
+        else if (chave === "TEXTO_VERTICAL") faixa.style.color = cor;
+      });
+    }
+
+    return corpo.replace(/<COR\s*,[^>]+>\s*/gi, "").trim();
+  }
+
+  function extrairArquivoImagem(linha) {
+    const matchImg = linha.match(/^<IMAGEM:\s*([^>]+)>$/i);
+    if (matchImg) {
+      return matchImg[1].trim();
+    }
+    return null;
+  }
+
+  function renderizarConteudo(container, texto, tituloSecao, estado = { alinhamento: null, recuoLinha1: false, recuoSemLinha1: false }) {
+    const padraoFmt = TAGS_FORMATACAO.map(escaparRegex).join("|");
+    const regexSub = new RegExp(`<(${padraoFmt})>([\s\S]*?)<\/\1>`, "gi");
+    let ultimo = 0;
+    let m;
+
+    while ((m = regexSub.exec(texto)) !== null) {
+      const antes = texto.slice(ultimo, m.index).trim();
+      if (antes) renderizarLinhas(container, antes, tituloSecao, estado);
+
+      const tag = m[1].toUpperCase();
+      const miolo = m[2].trim();
+      const box = document.createElement("div");
+      const novoEstado = { ...estado };
+
+      if (tag === "CENTRALIZAR") {
+        box.className = "alinhar-centro";
+        novoEstado.alinhamento = "centro";
+      } else if (tag === "JUSTIFICAR") {
+        box.className = "alinhar-justificado";
+        novoEstado.alinhamento = "justificado";
+      } else if (tag === "DIREITA") {
+        box.className = "alinhar-direita";
+        novoEstado.alinhamento = "direita";
+      } else if (tag === "ESQUERDA") {
+        box.className = "alinhar-esquerda";
+        novoEstado.alinhamento = "esquerda";
+      } else if (tag === "LINHA1_RECUO") {
+        box.className = "linha1-recuo";
+        novoEstado.recuoLinha1 = true;
+        novoEstado.recuoSemLinha1 = false;
+      } else if (tag === "RECUO_LINHA1-") {
+        box.className = "recuo-linha1-neg";
+        novoEstado.recuoSemLinha1 = true;
+        novoEstado.recuoLinha1 = false;
+      }
+
+      renderizarConteudo(box, miolo, tituloSecao, novoEstado);
+      container.appendChild(box);
+      ultimo = regexSub.lastIndex;
+    }
+
+    const resto = texto.slice(ultimo).trim();
+    if (resto) renderizarLinhas(container, resto, tituloSecao, estado);
+  }
+
+  function obterOuCriarGradeAbreviacoes(container) {
+    const ultimoFilho = container.lastElementChild;
+    if (ultimoFilho && ultimoFilho.classList.contains("grade-abreviacoes")) {
+      return ultimoFilho;
+    }
+    const grade = document.createElement("div");
+    grade.className = "grade-abreviacoes";
+    container.appendChild(grade);
+    return grade;
+  }
+
+  function renderizarLinhas(container, texto, tituloSecao, estado) {
+    const padraoTodasTags = [...SECOES_VALIDAS, ...TAGS_FORMATACAO].map(escaparRegex).join("|");
+    const regexLimpezaTags = new RegExp(`</?(?:${padraoTodasTags})>`, "gi");
+
+    texto.split(/
+?
+/).forEach(raw => {
+      let linha = raw.replace(regexLimpezaTags, "").trim();
+      if (!linha) return;
+
+      const arquivoImg = extrairArquivoImagem(linha);
+      if (arquivoImg) {
+        const divImg = document.createElement("div");
+        divImg.className = "bloco-imagem";
+
+        const img = document.createElement("img");
+        const caminhoRelativo = arquivoImg.replace(/^\.?\//, "");
+        img.src = `./${encodeURI(caminhoRelativo)}`;
+        img.alt = caminhoRelativo;
+        img.loading = "lazy";
+
+        divImg.appendChild(img);
+        container.appendChild(divImg);
+        return;
+      }
+
+      if (tituloSecao === "SUMÁRIO") {
+        const limpa = linha.replace(/^\./, "");
+        const div = document.createElement("div");
+        div.className = /^\d+\.\d+/.test(limpa) ? "linha-sumario sub" : "linha-sumario";
+        div.textContent = limpa;
+        container.appendChild(div);
+        return;
+      }
+
+      if (tituloSecao === "CONTEÚDO TEXTUAIS") {
+        if (/^\d+\.\d+\.?\s+/.test(linha)) {
+          const h2 = document.createElement("h2");
+          h2.className = "subtitulo-sec";
+          h2.textContent = linha;
+          container.appendChild(h2);
+          return;
+        }
+        if (/^\d+\.\s+/.test(linha)) {
+          const h1 = document.createElement("h1");
+          h1.className = "titulo-sec";
+          h1.textContent = linha;
+          container.appendChild(h1);
+          return;
+        }
+      }
+
+      if (/^(Figura|Tabela|Fonte)/i.test(linha)) {
+        const p = document.createElement("p");
+        p.className = "legenda";
+        p.textContent = linha;
+        container.appendChild(p);
+        return;
+      }
+
+      if (estado.recuoSemLinha1 && linha.includes(":")) {
+        const idxDoisPontos = linha.indexOf(":");
+        const prefixo = linha.slice(0, idxDoisPontos + 1).trim();
+        const descricao = linha.slice(idxDoisPontos + 1).replace(/^[	\s]+/, "").trim();
+
+        const grade = obterOuCriarGradeAbreviacoes(container);
+
+        const divPrefixo = document.createElement("div");
+        divPrefixo.className = "prefixo-abreviacao";
+        divPrefixo.textContent = prefixo;
+
+        const divDesc = document.createElement("div");
+        divDesc.className = "descricao-abreviacao";
+        divDesc.textContent = descricao;
+
+        grade.appendChild(divPrefixo);
+        grade.appendChild(divDesc);
+        return;
+      }
+
+      const p = document.createElement("p");
+      p.className = "item-texto";
+
+      if (estado.recuoSemLinha1) {
+        p.classList.add("recuado-sem-linha1");
+      } else if (estado.recuoLinha1) {
+        p.classList.add("recuado-linha1");
+        p.style.textIndent = "32px";
+      }
+
+      if (estado.alinhamento === "centro") {
+        p.style.textAlign = "center";
+      } else if (estado.alinhamento === "direita") {
+        p.style.textAlign = "right";
+      } else if (estado.alinhamento === "esquerda") {
+        p.style.textAlign = "left";
+      } else {
+        p.style.textAlign = "justify";
+      }
+
+      p.textContent = linha;
+      container.appendChild(p);
+    });
+  }
+
+  function renderizarDocumento(textoBruto) {
+    const texto = limparTextoBase(textoBruto);
+    const leitor = document.getElementById("leitor");
+    leitor.innerHTML = "";
+
+    const secoes = extrairSecoes(texto);
+    secoes.forEach(sec => {
+      const section = document.createElement("section");
+      section.className = "secao-bloco";
+      if (sec.titulo === "CAPA") section.classList.add("secao-capa");
+      if (sec.titulo === "FOLHA DE ROSTO") section.classList.add("secao-folha-rosto");
+
+      const faixa = document.createElement("div");
+      faixa.className = "faixa-lateral";
+
+      const rotulo = document.createElement("span");
+      rotulo.className = "rotulo-vertical";
+      rotulo.textContent = sec.titulo;
+      faixa.appendChild(rotulo);
+      section.appendChild(faixa);
+
+      const miolo = document.createElement("div");
+      miolo.className = "conteudo-secao";
+
+      const corpoSemCor = aplicarCorDaSecao(sec.corpo, section, faixa, miolo, sec.titulo);
+
+      if (sec.titulo === "FICHA CATALOGRÁFICA") {
+        const caixa = document.createElement("div");
+        caixa.className = "caixa-cip";
+        renderizarConteudo(caixa, corpoSemCor, sec.titulo, { alinhamento: null, recuoLinha1: false, recuoSemLinha1: false });
+        miolo.appendChild(caixa);
+      } else {
+        renderizarConteudo(miolo, corpoSemCor, sec.titulo, { alinhamento: null, recuoLinha1: false, recuoSemLinha1: false });
+      }
+
+      section.appendChild(miolo);
+      leitor.appendChild(section);
+    });
+  }
+
+  async function carregarDocumento() {
+    const leitor = document.getElementById("leitor");
+    leitor.innerHTML = `
+      <div class="secao-bloco">
+        <div class="faixa-lateral" style="background:#8c8c8c;color:#fff;">
+          <span class="rotulo-vertical">CARREGANDO</span>
+        </div>
+        <div class="conteudo-secao alinhar-centro">
+          <p>Carregando <strong>TESTE.txt</strong>...</p>
+        </div>
+      </div>
+    `;
+
+    try {
+      const urlComCacheBust = `${CAMINHO_TXT}?v=${Date.now()}`;
+      const resposta = await fetch(urlComCacheBust, { cache: "no-store" });
+      if (!resposta.ok) {
+        throw new Error(`HTTP ${resposta.status}`);
+      }
+      const texto = await resposta.text();
+      renderizarDocumento(texto);
+    } catch (erro) {
+      leitor.innerHTML = `
+        <div class="secao-bloco">
+          <div class="faixa-lateral" style="background:#8c8c8c;color:#fff;">
+            <span class="rotulo-vertical">AVISO</span>
+          </div>
+          <div class="conteudo-secao alinhar-centro">
+            <p>Não foi possível encontrar <strong>TESTE.txt</strong> nesta pasta.</p>
+            <p>Certifique-se de que <strong>index.html</strong> e <strong>TESTE.txt</strong> estejam juntos no mesmo repositório.</p>
+          </div>
+        </div>
+      `;
+    }
+  }
+
+  window.addEventListener("DOMContentLoaded", carregarDocumento);
+</script>
+</body>
+</html>
