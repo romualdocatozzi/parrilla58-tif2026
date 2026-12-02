@@ -1,26 +1,19 @@
 <CAPA>
-<COR, FUNDO=cinza_escuro, TEXTO=branco, FUNDO_VERTICAL=cinza_escuro2, TEXTO_VERTICAL=cinza_escuro2>
+<COR, FUNDO=cinza_escuro, TEXTO=branco, FUNDO_VERTICAL=cinza_escuro2, TEXTO_VERTICAL=cinza_claro>
 <CENTRALIZAR>
 <IMAGEM: LOGO_IGA_BRANCO.SVG>
-ROMUALDO CATOZZI
-PLANO DE NEGÓCIO – IGA TIF 2026
-PARRILLA 58: Hamburgueria Premium
-TIF - TRABALHO INTEGRADOR FINAL
-CAMPINAS / SP
-2026
+TEXTO PARA CENTRALIZAR
 </CENTRALIZAR>
 </CAPA>
 
 <FOLHA_DE_ROSTO>
 <COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro2>
 <CENTRALIZAR>
-ROMUALDO CATOZZI
-PLANO DE NEGÓCIO – IGA TIF 2026
-PARRILLA 58: Hamburgueria Premium
+TEXTO PARA CENTRALIZAR
 </CENTRALIZAR>
 <JUSTIFICAR>
 <LINHA1_RECUO>
-Trabalho de conclusão de curso apresentado ao IGA - Instituto Gastronômico das Américas, como parte dos requisitos necessários à obtenção do Certificado de Conclusão de Curso.
+TEXTO PARA JUSTIFICAR COM RECUO XXXXX XXXXX XXXXX XXXXX XXXXX XXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX.
 </LINHA1_RECUO>
 </JUSTIFICAR>
 <CENTRALIZAR>
@@ -32,48 +25,28 @@ CAMPINAS / SP
 <FICHA_CATALOGRÁFICA>
 <COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro2>
 <CENTRALIZAR>
-Dados Internacionais de Catalogação na Publicação (CIP)
+TEXTO PARA CENTRALIZAR
 </CENTRALIZAR>
 <JUSTIFICAR>
-Plano de negócio – IGA TIF 2026 : Parrilla 58: Hamburgueria Premium / Luzimar Pereira de Souza, Mariana Amaral Minussi, Romualdo Catozzi. – Campinas / SP, 2026. [Inserir nº de folhas] f. : il. Trabalho de Conclusão de Curso (Trabalho Integrador Final) – Instituto Gastronômico das Américas (IGA), Unidade Campinas, 2026. 1. Hamburgueria Premium. 2. Plano de negócios. 3. Parrilla. 4. Administração de restaurantes. 5. Gastronomia. I. Souza, Luzimar Pereira de. II. Minussi, Mariana Amaral. III. Catozzi, Romualdo. IV. Instituto Gastronômico das Américas. V. Título.
+TEXTO PARA JUSTIFICAR
 </JUSTIFICAR>
-<DIREITA>CDD – 647.95
+<DIREITA>
+TEXTO PARA DIREITA
 </DIREITA>
 </FICHA_CATALOGRÁFICA>
 
 <FOLHA_DE_APROVAÇÃO>
 <COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro2>
 <CENTRALIZAR>
-ROMUALDO CATOZZI
-PLANO DE NEGÓCIO – IGA TIF 2026
-PARRILLA 58: Hamburgueria Premium
+TEXTO PARA CENTRALIZAR
 </CENTRALIZAR>
 <JUSTIFICAR>
 <LINHA1_RECUO>
-Trabalho de Conclusão, apresentado ao Instituto Gastronômico das Américas (IGA), como parte das exigências para obtenção do Certificado de Conclusão de Curso.
+TEXTO PARA JUSTIFICAR COM RECUO XXXXX XXXXX XXXXX XXXXX XXXXX XXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX.
 </LINHA1_RECUO>
 </JUSTIFICAR>
-<CENTRALIZAR>Status do Trabalho:   [     ] Aprovado         [     ] Reprovado
-__________________________________________
-PROF. ME. DOUGLAS MARTINS DE OLIVEIRA Orientador
-__________________________________________
-PROFESSOR Convidado 1
-__________________________________________
-PROFESSOR Convidado 2
-CAMPINAS / SP
-2026
+<CENTRALIZAR>
+TEXTO PARA CENTRALIZAR
 </CENTRALIZAR>
 </FOLHA_DE_APROVAÇÃO>
-
-<DEDICATÓRIA>
-<COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro2>
-<CENTRALIZAR>
-DEDICATÓRIA
-</CENTRALIZAR>
-<JUSTIFICAR>
-<LINHA1_RECUO>
-Dedicamos este trabalho à nossa família, pelo apoio e suporte sempre presente; aos nossos amigos, pela parceria e incentivo neste período de ausência; e aos nossos professores, pela paciência e por nos transmitir o conhecimento na gastronomia.
-</LINHA1_RECUO>
-</JUSTIFICAR>
-</DEDICATÓRIA>
 
