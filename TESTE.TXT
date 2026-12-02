@@ -222,7 +222,7 @@ Fonte: O autor (2026)
 O termo "Parrilla" deixa claro o grande diferencial competitivo de mercado, que é assar o hambúrguer na brasa de verdade com lenha e carvão, enquanto o número "58" fixa de forma imediata o número do imóvel de localização na Rua Aparecida, ajudando o cliente a guardar o endereço na mente com facilidade. As cores oficiais do projeto são o Preto Brasa (que traz sofisticação e remete ao ferro das grelhas), o Terracota/Laranja Queimado (cor que lembra o fogo vivo, chama a atenção e estimula o apetite) e o Cinza Carvão para compor os textos informativos e os detalhes do salão. O design simplificado foi desenhado para manter uma ótima leitura e aplicação prática em embalagens térmicas, menus digitais no iFood, displays de mesa e materiais de divulgação.
 Registrar formalmente a marca no INPI (Instituto Nacional da Propriedade Industrial) é um passo necessário e estratégico para proteger a identidade do empreendimento contra cópias. Esse registro garante que nenhuma outra empresa no território nacional possa utilizar o nome fantasia ou o logotipo exclusivo. Vale ressaltar que a inscrição na Junta Comercial (JUCESP) só protege o nome da empresa dentro do estado de São Paulo, o que seria insuficiente para os planos de expansão. A exclusividade de uso do Nome Fantasia (Parrilla 58) e do logotipo estará protegida pelo registro no INPI, valendo para o país inteiro. Para blindar o funcionamento do negócio, o processo contará com solicitações de registro em duas categorias diferentes e complementares: a Classe 43 (que protege o serviço de restaurante, bar e fornecimento de alimentos no ponto físico) e a Classe 35 (que assegura a marca na internet, redes sociais e aplicativos de entrega). Uma vez concedido pelo órgão, o registro tem validade de 10 anos, podendo ser renovado consecutivamente
 Figura 5: Pesquisa da marca no INPI.
-<IMAGEM:>
+<IMAGEM: PESQUISA_INPI.JPG>
 Fonte: Instituto Nacional da Propriedade Industrial - INPI (2026)
 1.5 Contrato Social
 CONTRATO SOCIAL DE CONSTITUIÇÃO DE SOCIEDADE LIMITADA
@@ -279,17 +279,17 @@ _______________________________
 Nome: CPF:
 1.6 Estrutura organizacional
 A estrutura organizacional do empreendimento será desenhada para garantir a máxima eficiência operacional, dividindo as atribuições de forma clara entre a equipe de funcionários contratados e os sócios-administradores.
-[DEFINIR ATRIBUIÇÕES DOS 3 SÓCIOS]
+[----------------------------DEFINIR ATRIBUIÇÕES DOS 3 SÓCIOS----------------------------]
 Abaixo estão detalhados os cargos, a quantidade de vagas preenchidas, as remunerações oficiais e as respectivas atribuições técnicas para o funcionamento da Parrilla 58
 Gerente / Caixa - Quantidade 2 (1 turno diurno e 1 turno noturno): Responsável pela abertura e/ou fechamento financeiro e operacional do estabelecimento. Coordenação direta da equipe de salão, atendimento e limpeza, elaborando escalas de folgas e horários. Atendimento direto ao cliente no balcão e operação do sistema de frente de caixa (PDV), realizando recebimentos, emissão de notas fiscais e conciliação de cartões/Pix. Gestão de conflitos e atendimento a reclamações ou feedbacks de clientes na rotina diária.
 Barman - Quantidade 1 colaborador (turno noturno): Preparo e montagem de coquetéis e bebidas não alcoólicas, seguindo rigorosamente as fichas técnicas da casa. Organização, limpeza e higienização diária do balcão do bar, das chopeiras, geladeiras e utensílios de coquetelaria. Controle de estoque diário e contagem de vasilhames, destilados, insumos de bar e envase de chopes. Reposição e garantia de que todas as bebidas estejam na temperatura ideal para o serviço de salão e balcão.
 Atendente / Garçom - Quantidade 5 funcionários (2 turno diurno e 3 turno noturno): Recepção e acomodação dos clientes nas mesas, apresentação do cardápio e sugestão de acompanhamentos, bebidas e sobremesas. Registro dos pedidos no sistema digital/comanda eletrônica. Serviço de mesa, organização e montagem do salão antes da abertura. Retirada de pratos e copos usados, limpeza das mesas e suporte no empacotamento e despacho de delivery.
 Auxiliar de Limpeza - Quantidade 2 (1 turno diurno e 1 turno noturno): Higienização e conservação contínua de todas as áreas comuns da hamburgueria. Recolhimento de lixos e resíduos de todos os setores, efetuando o descarte correto segundo as normas da vigilância sanitária local. Operação da área de lavagem de utensílios do salão e da cozinha. Controle e zelo pelo estoque de produtos de limpeza e sanitização química da casa.
 Figura 6: Organograma Cargos / Funções
-<IMAGEM:>
+<IMAGEM: ORGANOGRAMA.JPG>
 Fonte: O autor (2026)
 Tabela 1: Folha de Pagamento
-<LINK:>
+<LINK: 55% https://docs.google.com/spreadsheets/d/e/2PACX-1vRz_td3eNpB5cEYN4DnUU1TzOJULxAZlRmkqGLsAvWu_XwN1XmyCbjdw0JIagAnPc_p87cec3fX0eOb/pubhtml?gid=1826279370&single=true&widget=false&headers=false&chrome=false&gridlines=false&range=b2:g16>
 Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026)
 Todos os cargos acima foram calculados aplicando a provisão exata de 39,37% de encargos adicionais sobre o salário-base (que incluem frações proporcionais de Férias com 11,11%, 13º Salário com 8,33%, FGTS com 8%, Provisão de Multa Rescisória com 4% e Previdenciário sobre encargos com 7,93%), ideal para empreendimentos do setor enquadradas no Simples Nacional.
 1.7 Missão, Visão e Valores
@@ -314,13 +314,13 @@ Retorno sobre o Investimento (ROI): Estruturar o financeiro e a reserva de caixa
 Taxa de Recorrência de Clientes (TRC): Assegurar que, no mínimo, 40% do faturamento bruto mensal do restaurante seja gerado por clientes fidelizados, que retornam ou realizam pedidos no delivery pelo menos duas vezes em um intervalo de 30 dias. A medição é controlada pelo banco de dados do sistema de gestão de relacionamento interligado ao PDV.
 Estabilidade da Equipe e Baixa Rotatividade (TRF): Manter a taxa de rotatividade de funcionários abaixo de 5% por semestre. O atingimento ocorre através da aplicação de conversas sobre o clima de trabalho, pagamentos pontuais de salários, treinamentos constantes de boas práticas (RDC nº 216) e um ambiente seguro.
 Tabela 2: Metodologia de Metas (KPIs do 1º Ano)
-<LINK:>
+<LINK: 50% https://docs.google.com/spreadsheets/d/e/2PACX-1vRz_td3eNpB5cEYN4DnUU1TzOJULxAZlRmkqGLsAvWu_XwN1XmyCbjdw0JIagAnPc_p87cec3fX0eOb/pubhtml?gid=1805719729&single=true&widget=false&headers=false&chrome=false&gridlines=false&range=b2:e10>
 Fonte: Dados do projeto, baseados em Wright, Kroll e Parnell (2015)
 Os dados de capacidade de salão, rotatividade e taxas financeiras descritos nesta seção encontram-se em perfeita harmonia com os dados estipulados no Conceito do Empreendimento (Tópico 1.1) e servem como base para a Projeção de Vendas Mensais (Tópico 5.2) e Indicadores de Viabilidade (Tópico 6.3). Todos os dados numéricos apresentados acima foram construídos com base no modelo de custos fixos, variáveis e planilhas operacionais do projeto, servindo de base real.
 1.9 Pesquisa de fornecedores
 O empreendimento trabalha sempre com duas opções de fornecedores para cada insumo. Essa prática auxilia na negociação de preços melhores, mantendo o custo da comida (CMV) sob controle. Todos os parceiros comerciais são de Campinas ou região e emitem nota fiscal eletrônica (NF-e).
 Tabela 3: Lista de fornecedores.
-<LINK:>
+<LINK:100% https://docs.google.com/spreadsheets/d/e/2PACX-1vRz_td3eNpB5cEYN4DnUU1TzOJULxAZlRmkqGLsAvWu_XwN1XmyCbjdw0JIagAnPc_p87cec3fX0eOb/pubhtml?gid=1845033935&single=true&widget=false&headers=false&chrome=false&gridlines=false&range=b2:c116>
 Fonte: Dados da pesquisa de mercado (2026).
 2. ASPECTOS MERCADOLÓGICOS / PLANO DE MKT
 A Parrilla 58 nasceu da vontade de criar um estabelecimento que une boa comida, atendimento de qualidade e um ambiente acolhedor. Para transformar essa ideia em um negócio de sucesso, será necessário compreender quem são os clientes, como o mercado funciona e quais oportunidades existem na região do Taquaral.
@@ -356,7 +356,7 @@ Em maio, o Dia Mundial do Hambúrguer conta com um lanche especial de edição l
 2.5 Análise SWOT
 A estruturação do planejamento estratégico da Parrilla 58 passa pela aplicação da matriz analítica SWOT, permitindo uma avaliação precisa por meio do cruzamento entre as forças e fraquezas operacionais internas (fatores controláveis) e as oportunidades e ameaças do mercado externo de Campinas (fatores não controláveis). Essa avaliação serve de base para se tomar as decisões, reduzindo os riscos de implantação e aproveitando ao máximo o potencial de clientes da região do Taquaral.
 Tabela 4: Análise SWOT
-<LINK:>
+<LINK:100% https://docs.google.com/spreadsheets/d/e/2PACX-1vRz_td3eNpB5cEYN4DnUU1TzOJULxAZlRmkqGLsAvWu_XwN1XmyCbjdw0JIagAnPc_p87cec3fX0eOb/pubhtml?gid=734408377&single=true&widget=false&headers=false&chrome=false&gridlines=false&range=b2:c7>
 Fonte: Dados do projeto, adaptados da matriz de Wright, Kroll e Parnell (2015)
 Para que a avaliação não seja limitada a uma listagem simples de dados, a administração da Parrilla 58 adota quatro direcionamentos estratégicos baseados na tabela SWOT:
 Estratégia de Ofensiva (Forças X Oportunidades): A empresa utiliza a localização na Rua Aparecida e o recuo de vagas próprias (F2) para atrair o fluxo de famílias de bom poder aquisitivo (O1) que frequentam o Parque Portugal nos finais de semana, promovendo o hambúrguer defumado na brasa (F1) como a principal opção gastronômica pós-lazer.
@@ -367,19 +367,19 @@ Estratégia de Defesa (Fraquezas X Ameaças): Para proteger o negócio contra a 
 3.1. Equipamentos, utensílios e mobiliário
 A infraestrutura operacional da hamburgueria é montada com equipamentos industriais de ótimo rendimento, utensílios adequados e móveis confortáveis que combinam com a proposta rústico-minimalista. Essa escolha garante a eficiência na produção das comidas e o atendimento adequado para as quarenta pessoas sentadas no salão, conforme detalhado no planejamento de investimentos a seguir.
 Tabela 5: Equipamentos, utensílios e mobiliário:
-<LINK:>
+<LINK: 100% https://docs.google.com/spreadsheets/d/e/2PACX-1vRz_td3eNpB5cEYN4DnUU1TzOJULxAZlRmkqGLsAvWu_XwN1XmyCbjdw0JIagAnPc_p87cec3fX0eOb/pubhtml?gid=1058343393&single=true&widget=false&headers=false&chrome=false&gridlines=false&range=c2:f122>
 Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026)
 3.2. Reforma, arquitetura, fachada e decoração
 A partir da escolha do imóvel na Rua Aparecida, nº 58, no Taquaral, são executadas as reformas de estrutura com base na proposta da hamburgueria. O planejamento da arquitetura e o design rústico-minimalista aproveitam os espaços com base nas fotos e plantas reais, garantindo uma redução de até quarenta por cento no investimento para a obra através de compras e orçamentos bem planejados.
 A tabela abaixo mostra os investimentos para a reforma, incluindo a fachada, as adaptações da cozinha e a disposição do salão para quarenta pessoas.
 Tabela 6: Investimento em Reforma, Arquitetura e Decoração
-<LINK:>
+<LINK: 40% https://docs.google.com/spreadsheets/d/e/2PACX-1vRz_td3eNpB5cEYN4DnUU1TzOJULxAZlRmkqGLsAvWu_XwN1XmyCbjdw0JIagAnPc_p87cec3fX0eOb/pubhtml?gid=893018764&single=true&widget=false&headers=false&chrome=false&gridlines=false&range=b2:c10>
 Fonte: Dados do projeto, com base nas projeções de custos pré-operacionais (2026)
 3.3. Despesas de Implantação
 Para assegurar a regularidade jurídica e o funcionamento legal da Parrilla 58 na cidade de Campinas - SP, é realizada uma verificação detalhada junto à página da Junta Comercial do Estado de São Paulo (JUCESP) e aos órgãos municipais. Todo esse mapeamento de registros, taxas obrigatórias e documentações iniciais conta com o suporte técnico e validação do escritório de contabilidade externa contratado, o qual também fica responsável por cuidar da futura folha de pagamento e das obrigações fiscais do Simples Nacional.
 Os valores investidos para a formalização legal do negócio, divididos entre os custos de abertura, licenças municipais ou sanitárias e a implantação tecnológica inicial, estão consolidados na tabela abaixo:
 Tabela 7: Custos de Registro, Licenciamento e Softwares de Implantação
-<LINK:>
+<LINK:50% https://docs.google.com/spreadsheets/d/e/2PACX-1vRz_td3eNpB5cEYN4DnUU1TzOJULxAZlRmkqGLsAvWu_XwN1XmyCbjdw0JIagAnPc_p87cec3fX0eOb/pubhtml?gid=1523761631&single=true&widget=false&headers=false&chrome=false&gridlines=false&range=b2:c19>
 Fonte: Dados do projeto, com base nas projeções de custos pré-operacionais (2026)
 4. ANÁLISE DE CUSTOS
 4.1. Criação das fichas técnicas do cardápio com estratégia de precificação

@@ -529,6 +529,38 @@
     return Math.min(num, 100);
   }
 
+  function parsearTagLink(conteudoTag) {
+    const limpo = (conteudoTag || "").trim();
+    if (!limpo) {
+      return { destino: "", pctAltura: null };
+    }
+
+    // Formato 1: <LINK: 55% https://...> ou <LINK: 55 https://...>
+    const matchPrefixo = limpo.match(/^(\d+(?:[.,]\d+)?)\s*%?\s*(?:,\s*)?(.+)$/);
+    if (matchPrefixo) {
+      const pct = parsearPercentualImagem(matchPrefixo[1]);
+      const destino = (matchPrefixo[2] || "").trim().replace(/,\s*$/, "");
+      if (pct !== null && destino) {
+        return { destino, pctAltura: pct };
+      }
+    }
+
+    // Formato 2: <LINK: https://..., 55%> ou <LINK: https://..., 55>
+    const partes = limpo.split(",");
+    if (partes.length >= 2) {
+      const pctFinal = parsearPercentualImagem(partes[partes.length - 1]);
+      if (pctFinal !== null) {
+        const destino = partes.slice(0, -1).join(",").trim();
+        return { destino, pctAltura: pctFinal };
+      }
+    }
+
+    return {
+      destino: limpo.replace(/,\s*$/, ""),
+      pctAltura: null
+    };
+  }
+
   function parsearAberturaLista(linha) {
     const match = linha.match(/^<LISTA\s*:\s*([^>]+)>$/i);
     if (!match) return null;
@@ -707,11 +739,11 @@
         return;
       }
 
-      // Link: <LINK: [LINK]> ou <LINK:>
+      // Link: <LINK: [LINK]> ou <LINK: [% ALTURA] [LINK]> ou <LINK:>
       const matchLink = linha.match(/^<LINK(?:\s*:\s*([^>]*))?>$/i);
       if (matchLink) {
         ulAtual = null;
-        const destino = (matchLink[1] || "").trim();
+        const { destino, pctAltura } = parsearTagLink(matchLink[1]);
         const divLink = document.createElement("div");
         divLink.className = "bloco-link";
 
@@ -730,6 +762,10 @@
             iframe.referrerPolicy = "no-referrer-when-downgrade";
             iframe.allowFullscreen = true;
             iframe.title = destino;
+            if (pctAltura !== null) {
+              iframe.style.aspectRatio = `100 / ${pctAltura}`;
+              iframe.style.height = "auto";
+            }
             divLink.appendChild(iframe);
           } else {
             const aviso = document.createElement("span");
