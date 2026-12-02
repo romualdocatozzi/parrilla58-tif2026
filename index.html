@@ -73,23 +73,25 @@
     min-width: 0;
     min-height: 260px;
     border-bottom: 1px solid #c4c4c4;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   .faixa-lateral {
     flex: 0 0 38px;
     width: 38px;
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    padding: 28px 0 18px 0;
+    align-self: stretch;
+    display: block;
+    text-align: center;
+    padding: 0 0 18px 0;
     user-select: none;
     transition: width 0.2s ease;
   }
 
   .rotulo-vertical {
     position: sticky;
-    top: 28px;
+    top: 20px;
+    display: inline-block;
+    margin: 24px auto 0 auto;
     writing-mode: vertical-rl;
     transform: rotate(180deg);
     font-size: 11px;
@@ -144,7 +146,7 @@
 
   .conteudo-secao p {
     margin-bottom: 12px;
-    text-align: justify;
+    text-align: left;
   }
 
   .conteudo-secao ul {
@@ -153,108 +155,132 @@
 
   .conteudo-secao li {
     margin-bottom: 6px;
-    text-align: justify;
+    text-align: left;
   }
 
-  /* Blocos Específicos com a Mesma Largura Máxima Padrão */
-  .bloco-capa {
+  /* Regras de Formatação de Bloco (<FMT_...>) */
+  .fmt-bloco {
+    width: 100%;
+    max-width: 100%;
+    margin: 10px 0;
+  }
+
+  .fmt-centro,
+  .fmt-centro p,
+  .fmt-centro li {
+    text-align: center !important;
+    text-indent: 0 !important;
+    padding-left: 0 !important;
+  }
+
+  .fmt-esquerda,
+  .fmt-esquerda p,
+  .fmt-esquerda li {
+    text-align: left !important;
+    text-indent: 0 !important;
+    padding-left: 0 !important;
+  }
+
+  .fmt-direita,
+  .fmt-direita p,
+  .fmt-direita li {
+    text-align: right !important;
+    text-indent: 0 !important;
+    padding-left: 0 !important;
+  }
+
+  .fmt-justificado,
+  .fmt-justificado p,
+  .fmt-justificado li {
+    text-align: justify !important;
+    text-indent: 0 !important;
+    padding-left: 0 !important;
+  }
+
+  .fmt-linha1-recuo,
+  .fmt-linha1-recuo p,
+  .fmt-linha1-recuo li {
+    text-align: justify !important;
+    text-indent: 2.2em !important;
+    padding-left: 0 !important;
+  }
+
+  .fmt-recuo-linha-1,
+  .fmt-recuo-linha-1 p,
+  .fmt-recuo-linha-1 li {
+    text-align: justify !important;
+    padding-left: 2.2em !important;
+    text-indent: -2.2em !important;
+  }
+
+  /* Tag <LISTA: ...> em Colunas (DIVs) */
+  .lista-colunas {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    min-height: 72vh;
+    gap: 6px;
+    margin: 12px 0 16px 0;
     width: 100%;
     max-width: 100%;
   }
 
-  .bloco-capa p {
-    text-align: center;
-  }
-
-  .bloco-folha-rosto {
+  .lista-linha {
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
+    flex-wrap: nowrap;
+    align-items: baseline;
+    gap: 12px;
     width: 100%;
     max-width: 100%;
   }
 
-  .bloco-folha-rosto p {
-    width: 100%;
-    max-width: 100%;
+  .lista-coluna {
+    min-width: 0;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
   }
 
-  .bloco-folha-rosto .texto-centralizado {
-    text-align: center;
-  }
-
-  .bloco-folha-rosto .texto-justificado {
-    text-align: justify;
-    margin: 24px 0;
-  }
-
-  .caixa-ficha-catalografica {
-    width: 100%;
-    max-width: 100%;
-    border: 1px solid currentColor;
-    padding: 20px 24px;
-    margin: 16px 0;
-  }
-
-  .caixa-ficha-catalografica p {
-    text-align: justify;
-  }
-
+  /* Imagens e Visualização Incorporada de Links */
   .bloco-imagem {
     margin: 18px 0;
-    text-align: center;
     width: 100%;
     max-width: 100%;
+    text-align: center;
   }
 
-  .bloco-imagem img {
+  .bloco-imagem img.imagem-quadro {
     display: block;
+    width: 100%;
     max-width: 100%;
     height: auto;
     margin: 0 auto;
     border-radius: 4px;
   }
 
-  .logo-capa {
-    max-width: 240px;
+  .bloco-link {
+    margin: 16px 0;
     width: 100%;
-    height: auto;
-    margin: 0 auto 24px auto;
+    max-width: 100%;
+  }
+
+  .visualizacao-link-quadro {
+    width: 100%;
+    max-width: 100%;
+    height: 380px;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    background: #ffffff;
     display: block;
   }
 
-  .link-documento {
+  .aviso-pendente {
     display: inline-block;
-    padding: 6px 12px;
-    margin: 6px 0;
-    border: 1px solid currentColor;
+    color: #d92626 !important;
+    font-weight: 700;
+    padding: 4px 8px;
+    border: 1px dashed #d92626;
     border-radius: 4px;
-    text-decoration: none;
-    color: inherit;
-    font-weight: 600;
-    font-size: 14px;
+    background: rgba(217, 38, 38, 0.08);
     max-width: 100%;
     overflow-wrap: break-word;
-  }
-
-  .link-documento:hover {
-    opacity: 0.8;
-  }
-
-  .linha-assinatura {
-    margin-top: 28px;
-    text-align: center;
-  }
-
-  .linha-assinatura p {
-    text-align: center;
   }
 
   /* Barra Inferior Fixa */
@@ -281,11 +307,12 @@
     .faixa-lateral {
       flex: 0 0 32px;
       width: 32px;
-      padding: 22px 0 14px 0;
+      padding: 0 0 14px 0;
     }
 
     .rotulo-vertical {
-      top: 22px;
+      top: 18px;
+      margin: 20px auto 0 auto;
       font-size: 10px;
       letter-spacing: 2.5px;
     }
@@ -294,6 +321,10 @@
       max-width: 100%;
       padding: 28px 24px;
       font-size: 14.5px;
+    }
+
+    .visualizacao-link-quadro {
+      height: 320px;
     }
   }
 
@@ -314,11 +345,12 @@
     .faixa-lateral {
       flex: 0 0 26px;
       width: 26px;
-      padding: 18px 0 12px 0;
+      padding: 0 0 12px 0;
     }
 
     .rotulo-vertical {
-      top: 18px;
+      top: 16px;
+      margin: 16px auto 0 auto;
       font-size: 9px;
       letter-spacing: 2px;
     }
@@ -347,8 +379,33 @@
       text-align: left;
     }
 
-    .caixa-ficha-catalografica {
-      padding: 14px 14px;
+    .fmt-linha1-recuo,
+    .fmt-linha1-recuo p,
+    .fmt-linha1-recuo li {
+      text-align: left !important;
+      text-indent: 1.6em !important;
+    }
+
+    .fmt-recuo-linha-1,
+    .fmt-recuo-linha-1 p,
+    .fmt-recuo-linha-1 li {
+      text-align: left !important;
+      padding-left: 1.6em !important;
+      text-indent: -1.6em !important;
+    }
+
+    .lista-linha {
+      flex-wrap: wrap;
+      gap: 4px 10px;
+    }
+
+    .lista-coluna {
+      max-width: 100% !important;
+      flex-basis: auto !important;
+    }
+
+    .visualizacao-link-quadro {
+      height: 260px;
     }
 
     #barra-rodape {
@@ -390,17 +447,22 @@
     laranja: "#d95d30"
   };
 
+  const MAPA_FMT = {
+    FMT_CENTRO: "fmt-centro",
+    FMT_ESQUERDA: "fmt-esquerda",
+    FMT_DIREITA: "fmt-direita",
+    FMT_JUSTIFICADO: "fmt-justificado",
+    FMT_LINHA1_RECUO: "fmt-linha1-recuo",
+    "FMT_RECUO_LINHA-1": "fmt-recuo-linha-1"
+  };
+
   function resolverCor(nomeCor, padrao) {
     if (!nomeCor) return padrao;
     const chave = nomeCor.trim().toLowerCase();
     return MAPA_CORES[chave] || nomeCor.trim();
   }
 
-  function parsearCabecalhoSecao(linha) {
-    const match = linha.match(/^<([^>]+)>(?:<COR,\s*([^>]+)>)?$/i);
-    if (!match) return null;
-
-    const titulo = match[1].trim();
+  function parsearCoresInline(strCores) {
     const configCores = {
       fundo: MAPA_CORES.cinza_claro,
       texto: MAPA_CORES.preto,
@@ -408,20 +470,145 @@
       textoVertical: MAPA_CORES.cinza_escuro3
     };
 
-    if (match[2]) {
-      const pares = match[2].split(",");
-      pares.forEach(par => {
-        const [k, v] = par.split("=").map(s => s && s.trim());
-        if (!k || !v) return;
-        const chave = k.toUpperCase();
-        if (chave === "FUNDO") configCores.fundo = resolverCor(v, configCores.fundo);
-        if (chave === "TEXTO") configCores.texto = resolverCor(v, configCores.texto);
-        if (chave === "FUNDO_VERTICAL") configCores.fundoVertical = resolverCor(v, configCores.fundoVertical);
-        if (chave === "TEXTO_VERTICAL") configCores.textoVertical = resolverCor(v, configCores.textoVertical);
-      });
+    if (!strCores) return configCores;
+
+    const pares = strCores.split(",");
+    pares.forEach(par => {
+      const [k, v] = par.split("=").map(s => s && s.trim());
+      if (!k || !v) return;
+      const chave = k.toUpperCase();
+      if (chave === "FUNDO") configCores.fundo = resolverCor(v, configCores.fundo);
+      if (chave === "TEXTO") configCores.texto = resolverCor(v, configCores.texto);
+      if (chave === "FUNDO_VERTICAL") configCores.fundoVertical = resolverCor(v, configCores.fundoVertical);
+      if (chave === "TEXTO_VERTICAL") configCores.textoVertical = resolverCor(v, configCores.textoVertical);
+    });
+
+    return configCores;
+  }
+
+  function parsearAberturaSecao(linha) {
+    const matchSecao = linha.match(/^<SECAO\s+([^>]+)>(?:<COR,\s*([^>]+)>)?$/i);
+    if (!matchSecao) return null;
+
+    return {
+      titulo: matchSecao[1].trim(),
+      cores: parsearCoresInline(matchSecao[2])
+    };
+  }
+
+  function ehFechamentoSecao(linha) {
+    return /^<\/SECAO>$/i.test(linha);
+  }
+
+  function parsearTagFormatacao(linha) {
+    const matchAbre = linha.match(/^<([A-Z0-9_-]+)>$/i);
+    if (matchAbre) {
+      const nome = matchAbre[1].toUpperCase();
+      if (MAPA_FMT[nome]) {
+        return { tipo: "abre", nome, classe: MAPA_FMT[nome] };
+      }
     }
 
-    return { titulo, cores: configCores };
+    const matchFecha = linha.match(/^<\/([A-Z0-9_-]+)>$/i);
+    if (matchFecha) {
+      const nome = matchFecha[1].toUpperCase();
+      if (MAPA_FMT[nome]) {
+        return { tipo: "fecha", nome, classe: MAPA_FMT[nome] };
+      }
+    }
+
+    return null;
+  }
+
+  function parsearPercentualImagem(rawPct) {
+    if (!rawPct) return null;
+    const limpo = rawPct.replace("%", "").trim().replace(",", ".");
+    if (!limpo) return null;
+    const num = Number(limpo);
+    if (Number.isNaN(num) || num <= 0) return null;
+    return Math.min(num, 100);
+  }
+
+  function parsearAberturaLista(linha) {
+    const match = linha.match(/^<LISTA\s*:\s*([^>]+)>$/i);
+    if (!match) return null;
+
+    const partes = match[1].split(",").map(p => p.trim()).filter(Boolean);
+    let larguras = partes
+      .map(p => parsearPercentualImagem(p))
+      .filter(n => n !== null);
+
+    if (larguras.length === 0) return null;
+
+    const soma = larguras.reduce((acc, val) => acc + val, 0);
+    if (soma < 100) {
+      larguras.push(Number((100 - soma).toFixed(2)));
+    } else if (soma > 100) {
+      larguras = larguras.map(val => Number(((val / soma) * 100).toFixed(2)));
+    }
+
+    return { larguras };
+  }
+
+  function ehFechamentoLista(linha) {
+    return /^<\/LISTA>$/i.test(linha);
+  }
+
+  function parsearTagImagem(conteudoTag) {
+    const limpo = (conteudoTag || "").trim();
+    if (!limpo) {
+      return { nome: "", pct: null };
+    }
+
+    const partes = limpo.split(",");
+    if (partes.length >= 2) {
+      const nome = partes[0].trim();
+      const pct = parsearPercentualImagem(partes.slice(1).join(","));
+      return { nome, pct };
+    }
+
+    const pctSozinho = parsearPercentualImagem(limpo);
+    if (pctSozinho !== null && /^\s*\d+(?:[.,]\d+)?\s*%?\s*$/.test(limpo)) {
+      return { nome: "", pct: pctSozinho };
+    }
+
+    return { nome: limpo, pct: null };
+  }
+
+  function converterParaUrlVisualizacao(destino) {
+    const urlLimpa = destino.trim();
+
+    if (/^https?:\/\//i.test(urlLimpa)) {
+      if (/google\.[a-z.]+\/maps/i.test(urlLimpa)) {
+        if (/\/maps\/embed/i.test(urlLimpa) || /[?&]output=embed/i.test(urlLimpa)) {
+          return urlLimpa;
+        }
+        const matchCoords = urlLimpa.match(/@(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)(?:,(\d+(?:\.\d+)?)z)?/);
+        const matchPlace = urlLimpa.match(/\/maps\/place\/([^/@?]+)/i);
+        const matchQuery = urlLimpa.match(/[?&](?:q|query)=([^&]+)/i);
+
+        let consulta = "";
+        if (matchPlace && matchPlace[1]) {
+          consulta = decodeURIComponent(matchPlace[1].replace(/\+/g, " "));
+        } else if (matchQuery && matchQuery[1]) {
+          consulta = decodeURIComponent(matchQuery[1].replace(/\+/g, " "));
+        } else if (matchCoords) {
+          consulta = `${matchCoords[1]},${matchCoords[2]}`;
+        }
+
+        if (consulta) {
+          const zoom = matchCoords && matchCoords[3] ? `&z=${encodeURIComponent(matchCoords[3])}` : "&z=17";
+          return `https://maps.google.com/maps?q=${encodeURIComponent(consulta)}${zoom}&output=embed`;
+        }
+      }
+      return urlLimpa;
+    }
+
+    if (/\.(png|jpg|jpeg|gif|webp|svg|pdf|html?|txt)$/i.test(urlLimpa)) {
+      return encodeURI(urlLimpa);
+    }
+
+    return null;
   }
 
   function escaparHtml(str) {
@@ -433,21 +620,46 @@
   }
 
   function formatarInline(texto) {
-    let html = escaparHtml(texto);
-    html = html.replace(/\*([^*]+)\*/g, "<em>$1</em>");
-    return html;
+    return escaparHtml(texto);
   }
 
-  function renderizarLinhas(linhas, tituloSecao) {
-    const tituloUpper = tituloSecao.toUpperCase();
-    const ehCapa = tituloUpper === "CAPA" || tituloUpper === "ANVERSO CAPA";
-    const ehFolhaRosto = tituloUpper === "FOLHA DE ROSTO";
-    const ehFicha = tituloUpper === "FICHA CATALOGRÁFICA" || tituloUpper === "FICHA CATALOGRAFICA";
+  function renderizarBlocoLista(configLista, linhasItens, classeFmtAtiva) {
+    const wrapper = document.createElement("div");
+    wrapper.className = "lista-colunas" + (classeFmtAtiva ? " fmt-bloco " + classeFmtAtiva : "");
 
-    const container = document.createElement("div");
-    if (ehCapa) container.className = "bloco-capa";
-    else if (ehFolhaRosto) container.className = "bloco-folha-rosto";
-    else if (ehFicha) container.className = "caixa-ficha-catalografica";
+    const larguras = configLista.larguras;
+    const qtdColunas = larguras.length;
+
+    linhasItens.forEach(linhaBruta => {
+      const linha = linhaBruta.trim();
+      if (!linha) return;
+
+      const celulas = linha.split("|").map(c => c.trim());
+      const divLinha = document.createElement("div");
+      divLinha.className = "lista-linha";
+
+      for (let i = 0; i < qtdColunas; i++) {
+        const pct = larguras[i];
+        const divCol = document.createElement("div");
+        divCol.className = "lista-coluna";
+        divCol.style.flex = `0 1 ${pct}%`;
+        divCol.style.maxWidth = `${pct}%`;
+        divCol.innerHTML = formatarInline(celulas[i] || "");
+        divLinha.appendChild(divCol);
+      }
+
+      wrapper.appendChild(divLinha);
+    });
+
+    return wrapper;
+  }
+
+  function renderizarGrupoLinhas(linhas, tituloSecao, classeFmtAtiva) {
+    const alvo = document.createElement("div");
+
+    if (classeFmtAtiva) {
+      alvo.className = "fmt-bloco " + classeFmtAtiva;
+    }
 
     let ulAtual = null;
 
@@ -458,74 +670,105 @@
         return;
       }
 
-      // Imagem: [IMAGEM: nome.ext] ou ![nome.ext]
-      const matchImg = linha.match(/^(?:!\[([^\]]+)\]|\[IMAGEM:\s*([^\]>]+)[\]>])$/i);
+      if (/^<COR,\s*([^>]+)>$/i.test(linha)) {
+        return;
+      }
+
+      // Imagem: <IMAGEM: [NOME], [%]> ou <IMAGEM: [NOME]> ou <IMAGEM:>
+      const matchImg = linha.match(/^<IMAGEM(?:\s*:\s*([^>]*))?>$/i);
       if (matchImg) {
         ulAtual = null;
-        const arquivo = (matchImg[1] || matchImg[2]).trim();
+        const { nome: nomeImg, pct: pctImg } = parsearTagImagem(matchImg[1]);
+
         const divImg = document.createElement("div");
         divImg.className = "bloco-imagem";
-        const img = document.createElement("img");
-        img.src = encodeURI(arquivo);
-        img.alt = arquivo;
-        if (ehCapa) img.className = "logo-capa";
-        divImg.appendChild(img);
-        container.appendChild(divImg);
+
+        if (!nomeImg) {
+          const aviso = document.createElement("span");
+          aviso.className = "aviso-pendente";
+          aviso.textContent = "[inserir IMAGEM]";
+          divImg.appendChild(aviso);
+        } else {
+          const img = document.createElement("img");
+          img.className = "imagem-quadro";
+          img.src = encodeURI(nomeImg);
+          img.alt = nomeImg;
+          if (pctImg !== null) {
+            img.style.width = pctImg + "%";
+            img.style.maxWidth = pctImg + "%";
+          } else {
+            img.style.width = "100%";
+            img.style.maxWidth = "100%";
+          }
+          divImg.appendChild(img);
+        }
+
+        alvo.appendChild(divImg);
         return;
       }
 
-      // Link: [LINK: texto]
-      const matchLink = linha.match(/^\[LINK:\s*([^\]]+)\]$/i);
+      // Link: <LINK: [LINK]> ou <LINK:>
+      const matchLink = linha.match(/^<LINK(?:\s*:\s*([^>]*))?>$/i);
       if (matchLink) {
         ulAtual = null;
-        const destino = matchLink[1].trim();
-        const a = document.createElement("a");
-        a.className = "link-documento";
-        a.textContent = destino;
-        if (/^https?:\/\//i.test(destino)) {
-          a.href = destino;
-          a.target = "_blank";
-          a.rel = "noopener noreferrer";
-        } else if (/\.(png|jpg|jpeg|gif|webp|svg|pdf)$/i.test(destino)) {
-          a.href = encodeURI(destino);
-          a.target = "_blank";
-          a.rel = "noopener noreferrer";
+        const destino = (matchLink[1] || "").trim();
+        const divLink = document.createElement("div");
+        divLink.className = "bloco-link";
+
+        if (!destino) {
+          const aviso = document.createElement("span");
+          aviso.className = "aviso-pendente";
+          aviso.textContent = "[inserir LINK]";
+          divLink.appendChild(aviso);
         } else {
-          a.href = "#";
-          a.onclick = e => e.preventDefault();
+          const urlEmbed = converterParaUrlVisualizacao(destino);
+          if (urlEmbed) {
+            const iframe = document.createElement("iframe");
+            iframe.className = "visualizacao-link-quadro";
+            iframe.src = urlEmbed;
+            iframe.loading = "lazy";
+            iframe.referrerPolicy = "no-referrer-when-downgrade";
+            iframe.allowFullscreen = true;
+            iframe.title = destino;
+            divLink.appendChild(iframe);
+          } else {
+            const aviso = document.createElement("span");
+            aviso.className = "aviso-pendente";
+            aviso.textContent = "[inserir LINK]";
+            divLink.appendChild(aviso);
+          }
         }
-        container.appendChild(a);
+
+        alvo.appendChild(divLink);
         return;
       }
 
-      // Títulos Markdown (#, ##, ###)
       if (linha.startsWith("### ")) {
         ulAtual = null;
         const h3 = document.createElement("h3");
         h3.innerHTML = formatarInline(linha.slice(4));
-        container.appendChild(h3);
+        alvo.appendChild(h3);
         return;
       }
       if (linha.startsWith("## ")) {
         ulAtual = null;
         const h2 = document.createElement("h2");
         h2.innerHTML = formatarInline(linha.slice(3));
-        container.appendChild(h2);
+        alvo.appendChild(h2);
         return;
       }
       if (linha.startsWith("# ")) {
         ulAtual = null;
         const h1 = document.createElement("h1");
         h1.innerHTML = formatarInline(linha.slice(2));
-        container.appendChild(h1);
+        alvo.appendChild(h1);
         return;
       }
 
-      // Listas com marcador (• ou -)
       if (/^[•\-]\s+/.test(linha)) {
         if (!ulAtual) {
           ulAtual = document.createElement("ul");
-          container.appendChild(ulAtual);
+          alvo.appendChild(ulAtual);
         }
         const li = document.createElement("li");
         li.innerHTML = formatarInline(linha.replace(/^[•\-]\s+/, ""));
@@ -536,18 +779,81 @@
       ulAtual = null;
       const p = document.createElement("p");
       p.innerHTML = formatarInline(linha);
-
-      if (ehFolhaRosto) {
-        if (linha.length > 90) {
-          p.className = "texto-justificado";
-        } else {
-          p.className = "texto-centralizado";
-        }
-      }
-
-      container.appendChild(p);
+      alvo.appendChild(p);
     });
 
+    return alvo;
+  }
+
+  function renderizarConteudoSecao(linhas, tituloSecao) {
+    const container = document.createElement("div");
+    const pilhaFmt = [];
+    let bufferAtual = [];
+    let listaAtual = null;
+
+    function topoClasseFmt() {
+      return pilhaFmt.length > 0 ? pilhaFmt[pilhaFmt.length - 1].classe : null;
+    }
+
+    function flushBuffer() {
+      if (bufferAtual.length === 0) return;
+      container.appendChild(
+        renderizarGrupoLinhas(bufferAtual, tituloSecao, topoClasseFmt())
+      );
+      bufferAtual = [];
+    }
+
+    function flushLista() {
+      if (!listaAtual) return;
+      container.appendChild(
+        renderizarBlocoLista(listaAtual.config, listaAtual.linhas, topoClasseFmt())
+      );
+      listaAtual = null;
+    }
+
+    linhas.forEach(linhaBruta => {
+      const linha = linhaBruta.trim();
+
+      if (listaAtual) {
+        if (ehFechamentoLista(linha)) {
+          flushLista();
+        } else {
+          listaAtual.linhas.push(linhaBruta);
+        }
+        return;
+      }
+
+      const aberturaLista = parsearAberturaLista(linha);
+      if (aberturaLista) {
+        flushBuffer();
+        listaAtual = {
+          config: aberturaLista,
+          linhas: []
+        };
+        return;
+      }
+
+      const fmtTag = parsearTagFormatacao(linha);
+      if (fmtTag) {
+        flushBuffer();
+        if (fmtTag.tipo === "abre") {
+          pilhaFmt.push(fmtTag);
+        } else if (fmtTag.tipo === "fecha") {
+          const idx = pilhaFmt.map(item => item.nome).lastIndexOf(fmtTag.nome);
+          if (idx !== -1) {
+            pilhaFmt.splice(idx, 1);
+          } else {
+            pilhaFmt.pop();
+          }
+        }
+        return;
+      }
+
+      bufferAtual.push(linhaBruta);
+    });
+
+    flushLista();
+    flushBuffer();
     return container;
   }
 
@@ -560,7 +866,17 @@
     let secaoAtual = null;
 
     linhas.forEach(linha => {
-      const cabecalho = parsearCabecalhoSecao(linha.trim());
+      const linhaTrim = linha.trim();
+
+      if (ehFechamentoSecao(linhaTrim)) {
+        if (secaoAtual) {
+          secoes.push(secaoAtual);
+          secaoAtual = null;
+        }
+        return;
+      }
+
+      const cabecalho = parsearAberturaSecao(linhaTrim);
       if (cabecalho) {
         if (secaoAtual) secoes.push(secaoAtual);
         secaoAtual = {
@@ -568,21 +884,30 @@
           cores: cabecalho.cores,
           linhas: []
         };
-      } else {
-        if (!secaoAtual) {
-          secaoAtual = {
-            titulo: "DOCUMENTO",
-            cores: {
-              fundo: MAPA_CORES.cinza_claro,
-              texto: MAPA_CORES.preto,
-              fundoVertical: MAPA_CORES.cinza_medio,
-              textoVertical: MAPA_CORES.cinza_escuro3
-            },
-            linhas: []
-          };
-        }
-        secaoAtual.linhas.push(linha);
+        return;
       }
+
+      if (!secaoAtual) {
+        if (!linhaTrim) return;
+        secaoAtual = {
+          titulo: "DOCUMENTO",
+          cores: {
+            fundo: MAPA_CORES.cinza_claro,
+            texto: MAPA_CORES.preto,
+            fundoVertical: MAPA_CORES.cinza_medio,
+            textoVertical: MAPA_CORES.cinza_escuro3
+          },
+          linhas: []
+        };
+      }
+
+      const matchCorIsolada = linhaTrim.match(/^<COR,\s*([^>]+)>$/i);
+      if (matchCorIsolada) {
+        secaoAtual.cores = parsearCoresInline(matchCorIsolada[1]);
+        return;
+      }
+
+      secaoAtual.linhas.push(linha);
     });
 
     if (secaoAtual) secoes.push(secaoAtual);
@@ -606,7 +931,7 @@
 
       const quadroConteudo = document.createElement("div");
       quadroConteudo.className = "conteudo-secao";
-      quadroConteudo.appendChild(renderizarLinhas(sec.linhas, sec.titulo));
+      quadroConteudo.appendChild(renderizarConteudoSecao(sec.linhas, sec.titulo));
 
       bloco.appendChild(faixa);
       bloco.appendChild(quadroConteudo);
