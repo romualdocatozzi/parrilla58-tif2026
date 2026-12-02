@@ -1,52 +1,564 @@
-<CAPA>
-<COR, FUNDO=cinza_escuro, TEXTO=branco, FUNDO_VERTICAL=cinza_escuro2, TEXTO_VERTICAL=cinza_claro>
-<CENTRALIZAR>
-<IMAGEM: LOGO_IGA_BRANCO.SVG>
-TEXTO PARA CENTRALIZAR
-</CENTRALIZAR>
-</CAPA>
-
-<FOLHA_DE_ROSTO>
-<COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro2>
-<CENTRALIZAR>
-TEXTO PARA CENTRALIZAR
-</CENTRALIZAR>
-<JUSTIFICAR>
-<LINHA1_RECUO>
-TEXTO PARA JUSTIFICAR COM RECUO XXXXX XXXXX XXXXX XXXXX XXXXX XXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX.
-</LINHA1_RECUO>
-</JUSTIFICAR>
-<CENTRALIZAR>
+<SECAO CAPA><COR, FUNDO=cinza_escuro, TEXTO=branco, FUNDO_VERTICAL=cinza_escuro2, TEXTO_VERTICAL=cinza_claro>
+<FMT_CENTRO>
+<IMAGEM: LOGO_IGA_BRANCO.SVG, 30%>
+ROMUALDO CATOZZI
+PLANO DE NEGÓCIO – IGA TIF 2026
+PARRILLA 58: Hamburgueria Premium
+TIF - TRABALHO INTEGRADOR FINAL
 CAMPINAS / SP
 2026
-</CENTRALIZAR>
-</FOLHA_DE_ROSTO>
+</SECAO>
 
-<FICHA_CATALOGRÁFICA>
-<COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro2>
-<CENTRALIZAR>
-TEXTO PARA CENTRALIZAR
-</CENTRALIZAR>
-<JUSTIFICAR>
-TEXTO PARA JUSTIFICAR
-</JUSTIFICAR>
-<DIREITA>
-TEXTO PARA DIREITA
-</DIREITA>
-</FICHA_CATALOGRÁFICA>
+<SECAO FOLHA DE ROSTO><COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro>
+<FMT_CENTRO>
+ROMUALDO CATOZZI
+PLANO DE NEGÓCIO – IGA TIF 2026
+PARRILLA 58: Hamburgueria Premium
+</FMT_CENTRO>
+<FMT_LINHA1_RECUO>
+Trabalho de conclusão de curso apresentado ao IGA - Instituto Gastronômico das Américas, como parte dos requisitos necessários à obtenção do Certificado de Conclusão de Curso.
+</FMT_LINHA1_RECUO>
+<FMT_CENTRO>
+CAMPINAS / SP
+2026
+</FMT_CENTRO>
+</SECAO>
 
-<FOLHA_DE_APROVAÇÃO>
-<COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro2>
-<CENTRALIZAR>
-TEXTO PARA CENTRALIZAR
-</CENTRALIZAR>
-<JUSTIFICAR>
-<LINHA1_RECUO>
-TEXTO PARA JUSTIFICAR COM RECUO XXXXX XXXXX XXXXX XXXXX XXXXX XXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX.
-</LINHA1_RECUO>
-</JUSTIFICAR>
-<CENTRALIZAR>
-TEXTO PARA CENTRALIZAR
-</CENTRALIZAR>
-</FOLHA_DE_APROVAÇÃO>
+<SECAO FICHA CATALOGRÁFICA><COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro>
+<FMT_CENTRO>
+Dados Internacionais de Catalogação na Publicação (CIP)
+</FMT_CENTRO>
+<FMT_JUSTIFICADO>
+Plano de negócio – IGA TIF 2026 : Parrilla 58: Hamburgueria Premium / Luzimar Pereira de Souza, Mariana Amaral Minussi, Romualdo Catozzi. – Campinas / SP, 2026. [Inserir nº de folhas] f. : il.
+Trabalho de Conclusão de Curso (Trabalho Integrador Final) – Instituto Gastronômico das Américas (IGA), Unidade Campinas, 2026. 1. Hamburgueria Premium. 2. Plano de negócios. 3. Parrilla. 4. Administração de restaurantes. 5. Gastronomia. I. Catozzi, Romualdo. II. Instituto Gastronômico das Américas. III. Título.
+</FMT_JUSTIFICADO>
+<FMT_DIREITA>
+CDD – 647.95
+</FMT_DIREITA>
+</SECAO>
 
+<SECAO FOLHA DE APROVAÇÃO><COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro>
+<FMT_CENTRO>
+ROMUALDO CATOZZI
+PLANO DE NEGÓCIO – IGA TIF 2026
+PARRILLA 58: Hamburgueria Premium
+</FMT_CENTRO>
+<FMT_LINHA1_RECUO>
+Trabalho de Conclusão, apresentado ao Instituto Gastronômico das Américas (IGA), como parte das exigências para obtenção do Certificado de Conclusão de Curso.
+</FMT_LINHA1_RECUO>
+<FMT_CENTRO>
+Status do Trabalho:   [     ] Aprovado         [     ] Reprovado
+____________________________________________________
+PROF. ME. DOUGLAS MARTINS DE OLIVEIRA Orientador
+____________________________________________________
+PROFESSOR Convidado 1
+____________________________________________________
+PROFESSOR Convidado 2
+CAMPINAS / SP
+2026
+</FMT_CENTRO>
+</SECAO>
+
+<SECAO DEDICATÓRIA><COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro>
+<FMT_CENTRO>
+DEDICATÓRIA
+</FMT_CENTRO>
+<FMT_LINHA1_RECUO>
+Dedicamos este trabalho à nossa família, pelo apoio e suporte sempre presente; aos nossos amigos, pela parceria e incentivo neste período de ausência; e aos nossos professores, pela paciência e por nos transmitir o conhecimento na gastronomia.
+</FMT_LINHA1_RECUO>
+</SECAO>
+
+<SECAO AGRADECIMENTOS><COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro>
+<FMT_CENTRO>
+AGRADECIMENTOS
+</FMT_CENTRO>
+<FMT_LINHA1_RECUO>
+Aos nossos professores, que foram muito além do esperado. Agradecemos pela generosidade em compartilhar suas experiências, pela exigência que nos fez evoluir e por nos ensinar a ter um olhar mais abrangente sobre a gastronomia.
+À nossas família, que sempre será nossa referência. Agradecemos pelo apoio e compreensão nos dias mais difíceis, pela paciência com a nossa ausência em momentos importantes. Vocês são a base que nos permitiu concluir esta etapa.
+Aos nossos amigos, que entenderam a rotina intensa, mas nunca deixaram de nos apoiar e incentivar, dando suporte emocional necessário para manter o equilíbrio.
+Aos nossos colegas de turma, pela parceria nas aulas e nas cozinhas. Crescemos, aprendemos e trabalhamos em equipe e levaremos essa experiência para a vida profissional.
+A todos que, de forma direta ou indireta, contribuíram para que tivéssemos sucesso ao terminar esse curso, o nosso muito obrigado.
+</FMT_LINHA1_RECUO>
+</SECAO>
+
+<SECAO RESUMO><COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro>
+<FMT_CENTRO>
+RESUMO
+</FMT_CENTRO>
+<FMT_LINHA1_RECUO>
+Este projeto nasceu da intenção de criar um negócio próprio na área de gastronomia que unisse qualidade, preço justo e um ambiente bem acolhedor. A ideia da Parrilla 58 é levar para o bairro Taquaral, em Campinas, uma experiência bem autêntica de hambúrguer na parrilla , focando em insumos de alta qualidade, acompanhamentos caprichados e um atendimento que faz o cliente se sentir em casa. Para tirar esse plano do papel, estudamos a realidade do mercado da região, definimos quem seria o nosso público-alvo e organizamos toda a estrutura necessária para a empresa funcionar bem: desde o plano de marketing e a parte financeira até os manuais de boas práticas da cozinha e a rotina do salão. No fim das contas, o que mostraremos ao longo deste trabalho é que, com uma gestão organizada, controle de custos e o diferencial do cardápio, a hamburgueria não é apenas um sonho, mas uma empresa totalmente viável, lucrativa e com um grande potencial de crescimento na cidade.
+Palavras-chave: Parrilla . Hambúrguer. Taquaral. Plano de Negócios. Gastronomia.
+</FMT_LINHA1_RECUO>
+</SECAO>
+
+<SECAO ABSTRACT><COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro>
+<FMT_CENTRO>
+ABSTRACT
+</FMT_CENTRO>
+<FMT_LINHA1_RECUO>
+This project came from our desire to create our own business in the gastronomy field, combining quality, fair prices, and a very welcoming environment. The idea behind Parrilla 58 is to bring an authentic parrilla burger experience to the Taquaral neighborhood in Campinas, focusing on high-quality ingredients, great side dishes, and service that makes customers feel at home. To make this plan happen, we dived headfirst into the local market reality, studied who our target audience would be, and organized all the structure needed for the business to run smoothly: from the marketing and financial plan to the kitchen's best practices manuals and salon routine. In the end, what we will show throughout this work is that with organized management, cost control, and our unique menu, the restaurant is not just a dream, but a fully viable, profitable business with great growth potential in the city.
+Keywords: Parrilla. Burger. Taquaral. Business Plan. Gastronomy.
+</FMT_LINHA1_RECUO>
+</SECAO>
+
+<SECAO ABREVIATURAS E SIGLAS><COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro>
+<FMT_CENTRO>
+ABREVIATURAS E SIGLAS
+</FMT_CENTRO>
+<LISTA: 8%>
+ABNT:|Associação Brasileira de Normas Técnicas
+ANVISA:|Agência Nacional de Vigilância Sanitária
+AVCB:|Auto de Vistoria do Corpo de Bombeiros
+CMV:|Custo de Mercadoria Vendida
+CNAE:|Classificação Nacional de Atividades Econômicas
+CRM:|Customer Relationship Management (Gestão de Relacionamento com o Cliente)
+DRE:|Demonstração do Resultado do Exercício
+INPI:|Instituto Nacional da Propriedade Industrial
+JUCESP:|Junta Comercial do Estado de São Paulo
+KDS:|Kitchen Display System (Sistema de Exibição de Cozinha)
+KPI:|Key Performance Indicator (Indicador-Chave de Desempenho)
+MDR:|Merchant Discount Rate (Taxa de desconto cobrada pelas adquirentes de cartão)
+NPS:|Net Promoter Score (Métrica de satisfação do cliente)
+PDV:|Ponto de Venda
+POP:|Procedimento Operacional Padrão
+RDC:|Resolução da Diretoria Colegiada
+ROI:|Return on Investment (Retorno sobre o Investimento)
+SWOT:|Strengths, Weaknesses, Opportunities, Threats (Forças, Fraquezas, Oportunidades e Ameaças)
+TIR:|Taxa Interna de Retorno
+TRC:|Taxa de Recorrência de Clientes
+TRF:|Taxa de Rotatividade de Funcionários - (Turnover)
+VPL:|Valor Presente Líquido
+</LISTA>
+</SECAO>
+
+<SECAO SUMÁRIO><COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro>
+<FMT_CENTRO>
+SUMÁRIO
+</FMT_CENTRO>
+<LISTA:4%>
+1.|A EMPRESA
+1.1|Conceito do Empreendimento
+1.2|Apresentação dos empreendedores
+1.3|Estudo da localização e escolha do ponto
+1.4|Logomarca e nome do empreendimento
+1.5|Contrato Social
+1.6|Estrutura organizacional
+1.7|Missão, Visão e Valores
+1.8|Metas - 1º Q (curto), 2º Q (médio) e 3º Q (longo)
+1.9|Pesquisa de fornecedores
+2.|ASPECTOS MERCADOLÓGICOS / PLANO DE MKT
+2.1.|Público-alvo
+2.2.|Pesquisa de concorrentes diretos e indiretos
+2.3.|Análise Competitiva
+2.4.|Estratégia 4 P's
+2.5.|Análise SWOT
+3.|INVESTIMENTOS
+3.1.|Equipamentos, utensílios e mobiliário
+3.2.|Reforma, arquitetura, fachada e decoração
+3.3.|Despesas de Implantação
+4.|ANÁLISE DE CUSTOS
+4.1.|Criação das fichas técnicas do cardápio com estratégia de precificação
+4.2.|Matérias-primas(estoque inicial mensal)
+4.3.|Despesas pré-operacionais
+4.4.|Custo fixo
+4.5.|Custo variável
+4.6.|Capital de giro
+5.|PROJEÇÃO DE VENDAS
+5.1.|Preços dos produtos (tabelas com margem de lucro – base Ficha técnica, simplificada – espelho do cardápio.
+5.2.|Projeção de vendas mensais
+5.3.|Potencial Total de Vendas e Potencial Médio de Vendas
+5.4.|Ticket médio
+6.|PROJEÇÃO FINANCEIRA
+6.1.|DRE Projetada - 12 meses
+6.2.|Fluxo de caixa - 12 meses
+6.3.|Indicadores de viabilidade
+7.|POP E MANUAL DE BOAS PRÁTICAS
+7.1.|POPs obrigatórios
+7.2.|Manual de Boas Práticas - RDC 216
+8.|CONCLUSÃO
+9.|REFERÊNCIAS BIBLIOGRÁFICAS
+10.|ANEXO - PLANTA BAIXA
+11.|ANEXO FORA DA ENCADERNAÇÃO</ESQUERDA>
+</LISTA>
+</SECAO>
+
+<SECAO CONTEÚDO_TEXTUAIS><COR, FUNDO=branco, TEXTO=preto, FUNDO_VERTICAL=cinza_claro, TEXTO_VERTICAL=cinza_escuro>
+<FMT_LINHA1_RECUO>
+1. A EMPRESA
+1.1 Conceito do Empreendimento
+Este plano de negócios servirá para mostrar como funcionará a criação, a abertura e o dia a dia de uma hamburgueria de alta qualidade chamada Parrilla 58, que ficará localizada no bairro do Taquaral, na cidade de Campinas, em São Paulo. A intenção principal do projeto será resolver a falta de opções desse tipo na região, juntando a ideia do hambúrguer muito bem-feito na brasa com o conforto, o capricho e a atenção que as pessoas costumam encontrar em restaurantes mais tradicionais.
+Na parte comercial, o empreendimento se posicionará bem no meio do mercado, ficará entre os fast-foods conhecidos de shopping e os restaurantes de alto padrão que cobram muito caro. Desse jeito, a Parrilla 58 trará um ambiente bem moderno, descontraído e gostoso, além de trabalhar com preços considerados justos, um atendimento especial e uma estrutura completa de bar para servir drinks e bebidas variadas. A prioridade total do comércio será fazer o cliente se sentir bem atendido, o empreendimento entregará um acolhimento especial, lanches muito saborosos e ingredientes de primeira linha, garantindo que o público vire cliente fiel e o espaço vire um ponto de referência para os moradores da região.
+O grande segredo para vencer a concorrência ficará por conta da cozinha, que trabalhará de forma totalmente artesanal, os ingredientes principais, os molhos da casa, as maioneses temperadas e os acompanhamentos serão fabricados no próprio local, sem usar aqueles produtos de fábrica cheios de conservantes químicos. Os hambúrgueres serão grelhadas em uma churrasqueira do tipo parrilla argentina, usando o carvão para gerar todo o calor necessário. Esse jeito de cozinhar será a parte mais importante de toda a produção, o sistema de grelhas inclinadas da parrilla segurará o suco da carne por dentro, mantendo o hambúrguer bem molhadinho, além de dar um gosto defumado e um cheiro muito bom que não dá para imitar nas chapas comuns ou nos broilers a gás.
+O público que mais frequentará o local será o pessoal de classe média e média-alta que mora ou trabalha por perto, que se dividirá em três grupos bem específicos de clientes: as famílias e os visitantes que procuram passeio e comida perto da Lagoa do Taquaral nos sábados, domingos e feriados; os trabalhadores e o pessoal dos escritórios da região que precisam de um almoço rápido, forte e de qualidade nos dias de semana; e os grupos de amigos, estudantes e casais que querem aproveitar o happy hour no fim de tarde ou sair para jantar, buscando conversar e se divertir em um lugar bacana.
+A escolha do bairro Taquaral foi porque a região é nobre, muito segura, cheia de moradores e com um comércio bastante forte, combinando com o tipo de cliente que o empreendimento quer atingir. O fato do ponto comercial ficar bem perto do Parque Portugal (a Lagoa do Taquaral) trará um movimento natural muito grande de pedestres e carros na porta, o que ajudará a economizar bastante, pois o negócio não dependerá tanto de propagandas caras na internet para conseguir os primeiros clientes. O imóvel escolhido para o funcionamento terá rampas e acessos fáceis para pessoas com dificuldades de mobilidade, caminhos simples para quem vem das grandes avenidas da cidade e um recuo seguro na calçada para os clientes estacionarem, além de uma área separada para a chegada e saída dos entregadores. O visual do lugar e a arrumação interna farão o cliente se sentir acolhido e à vontade assim que entrar, o destaque do salão será a cozinha aberta com parede de vidro, permitindo que todo mundo veja a parrilla funcionando, o controle do fogo e a montagem caprichada dos lanches.
+O trabalho conjunto entre o salão e a cozinha funcionará de forma moderna através de um sistema eletrônico de comandas que fará o atendimento andar sem travar. O espaço físico da hamburgueria contará com 40 assentos bem confortáveis. Os estudos de viabilidade indicarão que as mesas rodarão cerca de 2,5 vezes nos horários mais cheios, permitindo que a equipe atenda por volta de 116 clientes em cada noite de funcionamento. Ao mesmo tempo, a parte das entregas terá um espaço físico separado para montar e fechar as sacolas, garantindo que a movimentação dos motoboys e o barulho das caixas não atrapalhem o sossego dos clientes que estarão no salão. As entregas para fora atenderão os principais bairros de Campinas através dos aplicativos iFood e 99Food, e a empresa usará embalagens modernas para controlar o vapor, o que manterá a temperatura certa, a boa aparência do lanche e a batata frita bem crocante até chegar na casa do consumidor.
+A estratégia comercial usará um preço intermediário, focando bastante em oferecer um excelente custo-benefício para quem vai pagar a conta. Mesmo comprando insumos selecionados de fornecedores bons e de nível premium, a montagem do cardápio e o uso de receitas com pesos exatos melhorarão o trabalho na cozinha. Essa organização ajudará a aproveitar melhor os insumos, garantirá a guarda correta nas geladeiras e diminuirá ao máximo o desperdício de comida. A eficiência na produção dará para a Parrilla 58 uma condição muito boa para competir com as grandes marcas de fast-food e também com as lanchonetes tradicionais do bairro que fazem lanche prensado na chapa, o empreendimento entregará uma qualidade muito maior cobrando um valor parecido ou bem próximo da concorrência.
+A gerência e a administração da empresa serão divididas entre os três sócios de um jeito bem claro e organizado, deixando tudo no seu devido lugar. O setor de Salão e Hospitalidade cuidará diretamente dos garçons, dos ajudantes, da limpeza do espaço, da música de fundo e da forma de receber os clientes. O setor de Logística e Delivery controlará as entregas para fora, os aplicativos de delivery, as regras para a distância do envio e os anúncios de internet focados no bairro. O setor de Finanças e Controladoria olhará todo dia o dinheiro do empreendimento através do controle de caixa, dos pagamentos das contas do banco, das notas dos fornecedores, das taxas das maquininhas de cartão e dos relatórios de lucros e perdas do mês, conversando sempre com o escritório de contabilidade. Por fim, o setor de Gestão de Pessoas e Suprimentos ficará responsável por contratar e entrevistar funcionários, ensinar as regras de higiene da cozinha, montar as tabelas de folga do pessoal, fechar os contratos com os fornecedores e fazer as compras grandes de insumos.
+1.2 Apresentação dos empreendedores
+Para que o empreendimento alcance e consolide uma boa gestão e operação no mercado gastronômico de Campinas, a liderança da empresa é estruturada e dividida de maneira rigorosa entre os quatro sócios. Cada integrante assume a responsabilidade por uma área específica do negócio, unindo o talento técnico na cozinha com competências administrativas. Esta metodologia representa uma divisão estritamente profissional, onde cada indivíduo trabalha no campo em que possui melhor desempenho e aptidão, garantindo que tanto a parte interna (produção e cozinha) quanto a parte externa (cliente e salão) funcionem em sincronia. Esse equilíbrio reduz falhas e garante uma experiência padronizada do começo ao fim.
+ROMUALDO CATOZZI: Possui Ensino Médio completo e estuda Gastronomia no Instituto Gastronômico das Américas (IGA). Atua como parrillero e churrasqueiro com um pouco de experiência em assados, defumados e charcutaria. No empreendimento, é responsável pela produção interna, comandando o preparo dos hambúrgueres na brasa e o desenvolvimento dos insumos e guarnições artesanais, como molhos, conservas e empanados.
+A sociedade comercial surgiu porque foi identificada a falta de um empreendimento diferenciado em Campinas que unisse o sabor do autêntico hambúrguer feito na brasa ao conforto de ser atendido na mesa por um preço competitivo e justo. Juntando as técnicas de cozinha com a organização financeira, controle logístico e atenção no atendimento, construiu-se uma estrutura firme. Essa união de competências evita dificuldades na rotina diária, protege o negócio contra uma administração amadora e dá uma segurança maior de que o investimento retornará com lucro real e sustentável. Além disso, a divisão estabelecida cria uma base segura para o crescimento de futuras filiais e para a consolidação da marca na região.
+1.3 Estudo da localização e escolha do ponto
+O ponto comercial escolhido proporciona uma boa visibilidade para a fachada e fácil acesso para carros, pedestres e motoboys. A hamburgueria funcionará no bairro Taquaral, na Rua Aparecida, nº 58, local que fica bem na transição entre a calmaria das casas residenciais do bairro e as ruas principais de intenso comércio e lazer regional. Estar estrategicamente posicionado ali faz com que a fachada se transforme em um anúncio natural e espontâneo para os motoristas e pedestres que passam pelo local todos os dias, aumentando o reconhecimento da marca.
+Figura 1: Fotos da fachada e ambientes internos do imóvel original
+<IMAGEM: IMAGEM_DO_IMÓVEL.JPG>
+Fonte: BDL Imóveis (2026)
+A escolha da localização perto da Lagoa do Taquaral (Parque Portugal) ocorreu pelo fato de o bairro ter se tornado um grande polo de restaurantes de sucesso, fugindo do trânsito pesado do Centro ou do Cambuí. É uma região nobre que atrai milhares de famílias, atletas e turistas toda semana. Essas pessoas buscam opções de alimentação de qualidade após o período de lazer, gerando movimentação financeira à noite e, principalmente, nos fins de semana.
+O acesso ao local é fácil e rápido pelas grandes avenidas que cortam a cidade. Como um dos maiores problemas atuais de Campinas é encontrar vagas para acessar o comércio, o imóvel conta com um recuo na frente com vagas próprias, além de estar em uma rua tranquila para estacionar nas redondezas. Isso facilita a vida do cliente que vai jantar ou de quem passa apenas para retirar a comida rapidamente, além de oferecer uma área reservada e segura para os entregadores do delivery trabalharem com eficiência.
+O morador do Taquaral tem o perfil ideal para a estratégia de preços intermediários do restaurante: é uma classe média ativa, com bom poder aquisitivo e que consome frequentemente fora de casa. Com a chegada constante de novos prédios de apartamentos e escritórios modernos no bairro, há a garantia de público tanto no horário do almoço (profissionais que trabalham na região) quanto no período da noite e fins de semana (moradores locais e grupos de amigos no happy hour).
+Figura 2: Mapa da localização do imóvel e seus arredores.
+<LINK: https://www.google.com/maps/place/R.+Aparecida,+58+-+Taquaral,+Campinas+-+SP,+13076-005/@-22.8800125,-47.0516975,17z/data=!3m1!4b1!4m6!3m5!1s0x94c8c5fa7ac22001:0xa35c828621856112!8m2!3d-22.8800175!4d-47.0491226!16s%2Fg%2F11jsjjq8cc?authuser=0&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D>
+Fonte: Google Maps (2026)
+O empreendimento adotará um estilo rústico e minimalista, que combina com o conceito de fogo, fumaça e brasa. O ambiente contará com paredes de tijolo aparente, acabamentos em cimento queimado, estruturas de ferro preto e mesas feitas de madeira de demolição. A proposta evita o excesso de enfeites desnecessários, justamente para deixar o salão amplo, limpo e visualmente agradável. A iluminação será amarelada e quente para criar um clima acolhedor e confortável para os clientes
+O objetivo é fazer com que o cliente se desligue da rotina e esqueça a correria da rua ao entrar no espaço. O salão terá uma cozinha aberta totalmente planejada, onde o público conseguirá ver a parrilla funcionando em tempo real e os hambúrgueres sendo montados com agilidade atrás de um vidro seguro e higiênico. O aroma de churrasco no ar e uma música ambiente animada e bem regulada transformarão a espera pela comida em uma experiência agradável. O salão misturará mesas tradicionais para as famílias com mesas compridas coletivas e balcões altos com banquetas, ideais para o happy hour e a integração entre as pessoas.
+Figura 3: Demonstrativo do Estilo de Ambiente e Decoração.
+<IMAGEM: ESTILO_AMBIENTE2.PNG>
+Fonte: Dados do projeto, gerados por meio de inteligência artificial (2026).
+1.4 Logomarca e nome do empreendimento
+Para combinar com o estilo rústico e a proposta de valor do empreendimento, a marca é limpa, moderna e direta, mostrando logo de início a especialidade máxima para o público: o fogo da parrilla e a qualidade dos insumos. Essa identidade visual minimalista funciona para materiais de marketing, embalagens personalizadas, aplicativos de entrega, sites e uniformes de todas as equipes de trabalho.
+Figura 4: Logomarca e padrões de cores.
+<IMAGEM: LOGOMARCA_PARRILLA58.JPG>
+Fonte: O autor (2026)
+O termo "Parrilla" deixa claro o grande diferencial competitivo de mercado, que é assar o hambúrguer na brasa de verdade com lenha e carvão, enquanto o número "58" fixa de forma imediata o número do imóvel de localização na Rua Aparecida, ajudando o cliente a guardar o endereço na mente com facilidade. As cores oficiais do projeto são o Preto Brasa (que traz sofisticação e remete ao ferro das grelhas), o Terracota/Laranja Queimado (cor que lembra o fogo vivo, chama a atenção e estimula o apetite) e o Cinza Carvão para compor os textos informativos e os detalhes do salão. O design simplificado foi desenhado para manter uma ótima leitura e aplicação prática em embalagens térmicas, menus digitais no iFood, displays de mesa e materiais de divulgação.
+Registrar formalmente a marca no INPI (Instituto Nacional da Propriedade Industrial) é um passo necessário e estratégico para proteger a identidade do empreendimento contra cópias. Esse registro garante que nenhuma outra empresa no território nacional possa utilizar o nome fantasia ou o logotipo exclusivo. Vale ressaltar que a inscrição na Junta Comercial (JUCESP) só protege o nome da empresa dentro do estado de São Paulo, o que seria insuficiente para os planos de expansão. A exclusividade de uso do Nome Fantasia (Parrilla 58) e do logotipo estará protegida pelo registro no INPI, valendo para o país inteiro. Para blindar o funcionamento do negócio, o processo contará com solicitações de registro em duas categorias diferentes e complementares: a Classe 43 (que protege o serviço de restaurante, bar e fornecimento de alimentos no ponto físico) e a Classe 35 (que assegura a marca na internet, redes sociais e aplicativos de entrega). Uma vez concedido pelo órgão, o registro tem validade de 10 anos, podendo ser renovado consecutivamente
+Figura 5: Pesquisa da marca no INPI.
+<IMAGEM:>
+Fonte: Instituto Nacional da Propriedade Industrial - INPI (2026)
+1.5 Contrato Social
+CONTRATO SOCIAL DE CONSTITUIÇÃO DE SOCIEDADE LIMITADA
+QUALIFICAÇÃO DOS SÓCIOS:
+• ROMUALDO CATOZZI, brasileiro, solteiro, Cozinheiro, portador da Cédula de Identidade RG nº 00.000.000-0 SSP/SP, inscrito no CPF/ME sob o nº 000.000.000-00, residente e domiciliado na Rua Sem Nome, 00, Vila Desconhecida, 00000-000, Campinas - SP.
+Os signatários acima qualificados resolvem, por mútuo acordo, constituir uma Sociedade Limitada, que se regerá pelas disposições do Código Civil Brasileiro (Lei nº 10.406/2002) e pelas cláusulas seguintes:
+CLÁUSULA 1ª - DA DENOMINAÇÃO E NOME FANTASIA
+A sociedade girará sob a denominação (Razão Social) de L.M.R. HAMBURGUERIA LTDA, devidamente registrada na Junta Comercial do Estado de São Paulo sob nº 000.000.000/0000-00, e nome fantasia de PARRILA 58 – Hamburgueria Premium, devidamente registrado junto ao Instituto Nacional da Propriedade Industrial (INPI) sob nº 000.000.000-00, nas classes econômicas pertinentes.
+CLÁUSULA 2ª - DA SEDE E FORO
+A sociedade terá sua sede na Rua Aparecida, nº 58, Bairro Taquaral, 13076-000, na cidade de Campinas, Estado de São Paulo, foro que as partes elegem para dirimir quaisquer dúvidas oriundas deste instrumento.
+• § Único: A sociedade poderá, a qualquer tempo, abrir ou fechar filiais, agências ou escritórios em qualquer parte do território nacional, mediante alteração contratual assinada pela maioria do capital social.
+CLÁUSULA 3ª - DO OBJETO SOCIAL
+O objeto da sociedade consistirá de forma estrita na exploração do ramo de :
+• CNAE Principal: 5611-2/01 - Restaurantes e similares;
+• CNAE Secundário: 5620-1/02 - Serviços de alimentação para eventos e recepções – bufê;
+• CNAE Secundário: 4723-7/00 - Comércio varejista de bebidas.
+CLÁUSULA 4ª - DO CAPITAL SOCIAL
+O Capital Social é de R$ 900.000,00 – Novecentos Mil Reais, dividido em 900.000 quotas no valor nominal de R$ 1,00 (um real) cada uma, totalmente subscritas e integralizadas neste ato, em moeda corrente do País, distribuídas entre os sócios da seguinte forma:
+• LUZIMAR PEREIRA DE SOUZA: 300.000 quotas, no valor de R$ 1,00, representando 33,33% do capital social;
+• MARIANA AMARAL MINUSSI: 300.000 quotas, no valor de R$ 1,00, representando 33,34% do capital social;
+• ROMUALDO CATOZZI: 300.000 quotas, no valor de R$ 1,00, representando 33,33% do capital social;
+Nota de Responsabilidade: A responsabilidade de cada sócio é limitada ao valor de suas quotas, mas todos respondem solidariamente pela integralização do capital social, nos termos do art. 1.052 do Código Civil.
+CLÁUSULA 5ª - DO PRAZO DE DURAÇÃO
+O prazo de duração da sociedade é por tempo indeterminado, iniciando-se suas atividades na data de arquivamento deste instrumento na Junta Comercial do Estado de São Paulo (JUCESP).
+CLÁUSULA 6ª - DA ADMINISTRAÇÃO E USO DA FIRMA
+A administração da sociedade caberá a todos os sócios, que assinarão sob a designação de Administradores.
+§ 1º (Atos Ordinários/Isolados): Para os atos de gestão rotineira do restaurante (compras de insumos, contratação e demissão de funcionários operacionais, pagamento de fornecedores e rotinas bancárias de até R$ 10.000,00 (dez mil reais), os administradores poderão assinar isoladamente.
+§ 2º (Atos Extraordinários/Conjuntos): Para atos que envolvam a oneração de bens imóveis, alienação de ativos fixos, assinatura de contratos de empréstimo ou financiamento bancário, ou contratos de prestação de serviços com valor superior a R$ 10.000,00 (dez mil reais), será obrigatória a assinatura conjunta de, no mínimo, 2 (dois) sócios administradores.
+§ 3º (Proibição): É expressamente vedado o uso da denominação social em negócios alheios aos objetivos da sociedade, tais como avais, fianças, garantias ou endossos de favor.
+CLÁUSULA 7ª - DO PRÓ-LABORE E DISTRIBUIÇÃO DE LUCROS
+Os sócios que efetivamente exercerem funções administrativas e operacionais na rotina diária da hamburgueria farão jus a um pró-labore mensal fixado de comum acordo, em conformidade com as regras fiscais e os encargos legais vigentes.
+§ Único: Os lucros ou prejuízos apurados em balanço patrimonial serão distribuídos ou suportados pelos sócios na exata proporção de suas quotas de capital, podendo haver a distribuição desproporcional de lucros desde que deliberada por unanimidade em ata de reunião de sócios.
+CLÁUSULA 8ª - DA CESSÃO E TRANSFERÊNCIA DE QUOTAS
+As quotas são indivisíveis e não poderão ser cedidas ou transferidas a terceiros estranhos à sociedade sem o consentimento expresso e por escrito dos demais sócios, aos quais é assegurado o direito de preferência na aquisição das quotas, em igualdade de condições e preço.
+§ Único: O sócio que desejar se retirar ou ceder suas quotas deverá notificar os demais por escrito, discriminando preço e condições de pagamento, dispondo os sócios remanescentes o prazo legal de 30 (trinta) dias para exercer o direito de preferência.
+CLÁUSULA 9ª - DO EXERCÍCIO SOCIAL E DEMONSTRAÇÕES FINANCEIRAS
+O exercício social coincidirá com o ano civil, encerrando-se impreterivelmente em 31 de dezembro de cada ano. Nesta data, a administração procederá à elaboração das demonstrações financeiras obrigatórias, incluindo o Balanço Patrimonial e a Demonstração do Resultado do Exercício (DRE).
+CLÁUSULA 10ª - DO FALECIMENTO, INTERDIÇÃO OU RETIRADA DE SÓCIO
+No caso de falecimento, interdição ou invalidez de qualquer um dos sócios, a sociedade não será dissolvida.
+§ 1º (Haveres dos Herdeiros): Os herdeiros ou sucessores do sócio falecido não ingressarão automaticamente na administração ativa da sociedade. Os haveres correspondentes serão apurados por meio de um balanço especial realizado na data do evento (Valor Patrimonial Real), e serão quitados pela sociedade aos herdeiros em até 24 (vinte e quatro) parcelas mensais, iguais e sucessivas, corrigidas monetariamente, vencendo a primeira 90 (noventa) dias após a liquidação do balanço.
+§ 2º (Ingresso por Acordo): O ingresso definitivo de herdeiros na condição de sócios ativos dependerá da anuência unânime dos sócios remanescentes.
+CLÁUSULA 11ª - DA DECLARAÇÃO DE DESIMPEDIMENTO
+Os administradores declaram, sob as penas da lei, que não estão impedidos de exercer a administração da sociedade por lei especial, ou em virtude de condenação criminal, nos termos do artigo 1.011, § 1º, do Código Civil.
+CLÁUSULA 12ª - DA REGÊNCIA SUPLETIVA
+Regem-se pelas disposições da Lei das Sociedades por Ações (Lei nº 6.404/76) os casos omissos neste contrato social, conforme faculta o § Único do artigo 1.053 da Lei nº 10.406/2002.
+E, por estarem assim justos e contratados, assinam o presente instrumento em 3 (três) vias de igual teor e forma, para um só efeito, na presença das testemunhas abaixo.
+Campinas - SP, 01 de JANEIRO de 2027.
+_______________________________
+ROMUALDO CATOZZI Sócio-Administrador
+Testemunhas:
+_______________________________
+Nome: CPF:
+_______________________________
+Nome: CPF:
+1.6 Estrutura organizacional
+A estrutura organizacional do empreendimento será desenhada para garantir a máxima eficiência operacional, dividindo as atribuições de forma clara entre a equipe de funcionários contratados e os sócios-administradores.
+[DEFINIR ATRIBUIÇÕES DOS 3 SÓCIOS]
+Abaixo estão detalhados os cargos, a quantidade de vagas preenchidas, as remunerações oficiais e as respectivas atribuições técnicas para o funcionamento da Parrilla 58
+Gerente / Caixa - Quantidade 2 (1 turno diurno e 1 turno noturno): Responsável pela abertura e/ou fechamento financeiro e operacional do estabelecimento. Coordenação direta da equipe de salão, atendimento e limpeza, elaborando escalas de folgas e horários. Atendimento direto ao cliente no balcão e operação do sistema de frente de caixa (PDV), realizando recebimentos, emissão de notas fiscais e conciliação de cartões/Pix. Gestão de conflitos e atendimento a reclamações ou feedbacks de clientes na rotina diária.
+Barman - Quantidade 1 colaborador (turno noturno): Preparo e montagem de coquetéis e bebidas não alcoólicas, seguindo rigorosamente as fichas técnicas da casa. Organização, limpeza e higienização diária do balcão do bar, das chopeiras, geladeiras e utensílios de coquetelaria. Controle de estoque diário e contagem de vasilhames, destilados, insumos de bar e envase de chopes. Reposição e garantia de que todas as bebidas estejam na temperatura ideal para o serviço de salão e balcão.
+Atendente / Garçom - Quantidade 5 funcionários (2 turno diurno e 3 turno noturno): Recepção e acomodação dos clientes nas mesas, apresentação do cardápio e sugestão de acompanhamentos, bebidas e sobremesas. Registro dos pedidos no sistema digital/comanda eletrônica. Serviço de mesa, organização e montagem do salão antes da abertura. Retirada de pratos e copos usados, limpeza das mesas e suporte no empacotamento e despacho de delivery.
+Auxiliar de Limpeza - Quantidade 2 (1 turno diurno e 1 turno noturno): Higienização e conservação contínua de todas as áreas comuns da hamburgueria. Recolhimento de lixos e resíduos de todos os setores, efetuando o descarte correto segundo as normas da vigilância sanitária local. Operação da área de lavagem de utensílios do salão e da cozinha. Controle e zelo pelo estoque de produtos de limpeza e sanitização química da casa.
+Figura 6: Organograma Cargos / Funções
+<IMAGEM:>
+Fonte: O autor (2026)
+Tabela 1: Folha de Pagamento
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026)
+Todos os cargos acima foram calculados aplicando a provisão exata de 39,37% de encargos adicionais sobre o salário-base (que incluem frações proporcionais de Férias com 11,11%, 13º Salário com 8,33%, FGTS com 8%, Provisão de Multa Rescisória com 4% e Previdenciário sobre encargos com 7,93%), ideal para empreendimentos do setor enquadradas no Simples Nacional.
+1.7 Missão, Visão e Valores
+Missão: Desconectar o cliente do ritmo acelerado do cotidiano urbano por meio de uma experiência gastronômica memorável com a culinária de fogo. A Parrilla 58 tem como propósito central oferecer o autêntico hambúrguer grelhado na brasa com rigoroso padrão de qualidade de insumos e hospitalidade no atendimento de mesa, garantindo eficiência operacional e sustentabilidade financeira.
+Visão: Consolidar a marca Parrilla 58, em um período de 5 anos (até 2031), como uma das 3 hamburguerias gourmet mais lembradas, frequentadas e recomendadas das regiões Norte e Leste de Campinas-SP, especificamente no bairro do Taquaral, tornando-se uma referência municipal de excelência em organização corporativa, segurança de alimentos e rentabilidade.
+Valores éticos e morais: A cultura organizacional da Parrilla 58 baseia-se na busca constante pela padronização e qualidade gastronômica, assegurando o padrão técnico e o combate ao desperdício. Essa eficiência é sustentada por uma gestão transparente e organizada, que garante a conformidade fiscal e o alinhamento ético entre os sócios. Na linha de frente, o empreendimento prioriza a hospitalidade e o foco na experiência do cliente, oferecendo um atendimento ágil e acolhedor, associado ao cumprimento rigoroso das normas de segurança dos alimentos (RDC nº 216 da ANVISA). Por fim, a empresa consolida seu papel através da responsabilidade socioambiental e da valorização humana, promovendo um ambiente de trabalho justo, além de assegurar o descarte correto e sustentável de todos os resíduos operacionais.
+1.8 Metas - 1º Q (curto), 2º Q (médio) e 3º Q (longo)
+O primeiro ano de funcionamento operacional e comercial da Parrilla 58 é avaliado por meio de uma divisão em três períodos de quatro meses (quadrimestres). Essa divisão estratégica tem como finalidade monitorar a curva de aprendizado da equipe de cozinha e salão, o grau de consolidação da marca no bairro Taquaral e a manutenção da saúde financeira e liquidez do fluxo de caixa projetado.
+Curto Prazo (1º ao 4º Mês: Abertura, Estabilização Operacional e Ponto de Equilíbrio)
+Custo da Comida Controlado (CMV Alvo): Fixar e manter o Custo de Mercadoria Vendida (CMV) em, no máximo, 32% do faturamento bruto médio. A apuração é realizada por meio da análise do inventário físico semanal com o relatório de vendas do sistema de PDV, utilizando como base as fichas técnicas para reduzir falhas de porcionamento.
+Eficiência de Atendimento (Lead Time: Tempo de Espera): Garantir que o tempo total entre o lançamento do pedido no sistema e a entrega do prato na mesa do cliente seja de no máximo 20 minutos. Esse indicador é avaliado via relatórios do sistema de exibição de cozinha (KDS), com foco na agilidade exigida pelo público que trabalha na região durante o horário de almoço nos dias úteis.
+Segurança Jurídica da Marca (INPI): Concluir a fase inicial de registros do Nome Fantasia e Identidade Visual junto ao Instituto Nacional da Propriedade Industrial (INPI), obtendo a publicação formal do pedido sem que ocorra problemas que impeçam o registro da marca no primeiro quadrimestre.
+Atingimento do Ponto de Equilíbrio: Alcançar o volume de vendas necessário para cobrir a totalidade dos custos fixos (folha de pagamento, encargos de 39,37%, aluguel, softwares) e custos variáveis até o encerramento do terceiro mês de funcionamento. O objetivo é não precisar de investimentos financeiros adicionais vindos do capital de giro inicial.
+Médio Prazo (5º ao 8º Mês: Crescimento Comercial, Aumento de Delivery e Qualidade).
+Indicador de Satisfação do Cliente: Implementar a metodologia Net Promoter Score (NPS) via avaliações digitais, com a meta de alcançar e sustentar um índice de aprovação superior a 85% (Zona de Excelência) em relação à hospitalidade do serviço de salão e ao padrão de sabor da parrilla.
+Representatividade do Delivery: Consolidar o canal de vendas externas (iFood e 99Food) de modo que ele passe a representar 25% do faturamento bruto mensal da empresa. Esse crescimento é sustentado pela expansão do raio de entrega para bairros vizinhos, como Cambuí e Centro, e pelo monitoramento da qualidade dos hambúrgueres entregues.
+Taxa de Ocupação e Giro de Salão: Atingir uma taxa média de giro de mesas de 2 vezes por período durante as noites de sexta-feira e almoços de domingo. Isso equivale a aproveitar a capacidade instalada para atender cerca de 80 clientes por turno nesses dias específicos, melhorando o faturamento por assento.
+Rentabilidade Líquida do Período: Encerrar o segundo quadrimestre apresentando uma margem de lucro líquido real entre 12% e 15% sobre a receita bruta total, após as deduções tributárias do Simples Nacional e taxas operacionais das empresas de cartão.
+Longo Prazo (9º ao 12º Mês: Consolidação Regional, Retenção e Espaço no Mercado)
+Ponto de Referência Gastronômica no Taquaral: Posicionar a Parrilla 58 no mercado de Campinas como uma das três hamburguerias gourmet mais lembradas e indicadas pelos moradores e frequentadores das zonas Norte e Leste da cidade.
+Retorno sobre o Investimento (ROI): Estruturar o financeiro e a reserva de caixa para iniciar a distribuição proporcional de lucros entre os cinco sócios-administradores, alinhado com o Contrato Social, mantendo o cronograma de retorno do capital inicial investido.
+Taxa de Recorrência de Clientes (TRC): Assegurar que, no mínimo, 40% do faturamento bruto mensal do restaurante seja gerado por clientes fidelizados, que retornam ou realizam pedidos no delivery pelo menos duas vezes em um intervalo de 30 dias. A medição é controlada pelo banco de dados do sistema de gestão de relacionamento interligado ao PDV.
+Estabilidade da Equipe e Baixa Rotatividade (TRF): Manter a taxa de rotatividade de funcionários abaixo de 5% por semestre. O atingimento ocorre através da aplicação de conversas sobre o clima de trabalho, pagamentos pontuais de salários, treinamentos constantes de boas práticas (RDC nº 216) e um ambiente seguro.
+Tabela 2: Metodologia de Metas (KPIs do 1º Ano)
+<LINK:>
+Fonte: Dados do projeto, baseados em Wright, Kroll e Parnell (2015)
+Os dados de capacidade de salão, rotatividade e taxas financeiras descritos nesta seção encontram-se em perfeita harmonia com os dados estipulados no Conceito do Empreendimento (Tópico 1.1) e servem como base para a Projeção de Vendas Mensais (Tópico 5.2) e Indicadores de Viabilidade (Tópico 6.3). Todos os dados numéricos apresentados acima foram construídos com base no modelo de custos fixos, variáveis e planilhas operacionais do projeto, servindo de base real.
+1.9 Pesquisa de fornecedores
+O empreendimento trabalha sempre com duas opções de fornecedores para cada insumo. Essa prática auxilia na negociação de preços melhores, mantendo o custo da comida (CMV) sob controle. Todos os parceiros comerciais são de Campinas ou região e emitem nota fiscal eletrônica (NF-e).
+Tabela 3: Lista de fornecedores.
+<LINK:>
+Fonte: Dados da pesquisa de mercado (2026).
+2. ASPECTOS MERCADOLÓGICOS / PLANO DE MKT
+A Parrilla 58 nasceu da vontade de criar um estabelecimento que une boa comida, atendimento de qualidade e um ambiente acolhedor. Para transformar essa ideia em um negócio de sucesso, será necessário compreender quem são os clientes, como o mercado funciona e quais oportunidades existem na região do Taquaral.
+O objetivo do empreendimento será construir uma marca forte, capaz de conquistar os clientes pela experiência oferecida, pela qualidade dos produtos e pelo diferencial da parrilla argentina. A proposta não consistirá apenas na venda de hambúrgueres, mas na criação de momentos únicos que estimulem o público a retornar ao estabelecimento.
+2.1. Público-alvo
+O foco do empreendimento não estará apenas em indivíduos consumindo hambúrgueres, mas abrangerá famílias aproveitando o passeio na Lagoa do Taquaral, amigos reunidos para conversar, casais em busca de um jantar agradável e profissionais que demandam uma refeição de qualidade sem abrir mão da praticidade.
+O público-alvo será formado principalmente por famílias, casais, grupos de amigos e profissionais da região de Campinas, especialmente dos bairros próximos ao Taquaral; trata-se de um público que valoriza a boa gastronomia, o atendimento acolhedor e experiências que vão além da alimentação. Os clientes serão pessoas em busca de qualidade, conveniência e autenticidade. Por isso, a Parrilla 58 oferecerá produtos artesanais, ingredientes selecionados e uma experiência completa, tanto no salão quanto no delivery, criando conexões e momentos que estimulem o retorno do cliente ao estabelecimento
+2.2. Pesquisa de concorrentes diretos e indiretos
+Campinas apresenta uma ampla variedade de opções no segmento de hamburguerias e alimentação, tais como Jerônimo Burger (rede brasileira de lanchonetes de smash burgers prensado em alta temperatura em chapa de aço), Cabana Burger (rede brasileira de hamburguerias do tipo smash, carnes nobres de Wagyu e um ambiente descontraído), Patties Burger (rede brasileira especializada no estilo ultra-smashed, famoso por seus discos de carne finíssimos e prensados na chapa, focada em um conceito informal e rápido), e hamburguerias artesanais da região, as quais, além de possuírem reconhecimento de mercado, contam com uma presença digital consolidada
+Como concorrentes indiretos, destacam-se as redes de fast-food, bares, restaurantes e steakhouses que disputam os mesmos momentos de consumo dos clientes.
+O diferencial do empreendimento será, além de uma alimentação excelente, um atendimento impecável e acolhedor, focado em criar um sentimento de pertencimento nos clientes. A proposta consistirá em oferecer uma experiência que vá além da refeição, conectando histórias e criando memórias por meio de uma gastronomia de alta qualidade.
+2.3. Análise Competitiva
+A Parrilla 58 opera em um mercado bem delimitado na cidade de Campinas, posicionando-se estrategicamente na faixa intermediária do setor de alimentação fora do lar. Para garantir a entrada no mercado e a saúde financeira do negócio, o diferencial competitivo é estruturado com base nas falhas mapeadas nos concorrentes diretos e indiretos da região do Taquaral.
+A concorrência direta é composta por hamburguerias artesanais de estilo premium e redes consolidadas com forte presença digital, como o Cabana Burger e o Madero, além de comércios locais de menor porte. A análise desses concorrentes revela uma dependência muito grande de sistemas automatizados de preparo (como grelhas a gás ou chapas elétricas de alta pressão), o que padroniza o produto final, mas retira o aspecto sensorial e artesanal do sabor defumado natural. A Parrilla 58 resolve essa semelhança através de seu principal diferencial operacional: o preparo em parrilla argentina alimentada exclusivamente por lenha e carvão vegetal. Esse método garante a selagem imediata do hambúrguer, mantendo o suco da carne e trazendo uma assinatura de sabor defumado que não pode ser copiada de forma industrial pela concorrência.
+Em relação à concorrência indireta — formada por redes de fast-food de alta rotatividade (como Jerônimo e McDonald's) e churrascarias ou bares tradicionais do bairro —, a fragilidade identificada está na divisão do atendimento e dos preços. Enquanto o modelo de fast-food oferece rapidez e preços baixos cobrando o preço de um atendimento impessoal, sem serviço de mesa e com produtos ultraprocessados, as churrascarias tradicionais cobram um valor por pessoa muito elevado e dificultam o acesso para o consumo do dia a dia ou familiar. O diferencial competitivo da Parrilla 58 é o equilíbrio exato dessa balança de valor: o restaurante entrega a velocidade exigida pelo público que trabalha na região no almoço e o acolhimento do serviço de mesa para famílias e grupos no jantar, praticando um preço intermediário altamente competitivo e focado em um excelente custo-benefício.
+Além disso, a estrutura física do ponto comercial na Rua Aparecida, nº 58, funciona como um diferencial de conveniência. Diante do trânsito pesado e da grande falta de vagas de estacionamento nos polos gastronômicos tradicionais de Campinas (como o Cambuí e o Centro), o imóvel selecionado oferece um recuo estratégico na calçada com vagas de estacionamento próprias e facilidade de acesso.
+A arquitetura aberta da cozinha — onde o cliente acompanha o movimento do fogo e a montagem dos lanches em tempo real atrás de um vidro higiênico — transforma o preparo técnico em uma experiência visual para o cliente. Essa transparência, somada à eliminação completa de conservantes químicos nos molhos e acompanhamentos de fabricação própria, consolida a Parrilla 58 não apenas como uma opção de alimentação rápida, mas como um destino gastronômico autêntico, seguro e de alta fidelização nas zonas Norte e Leste de Campinas.
+2.4. Estratégia 4 P's
+Produto: Cardápio enxuto focado em hambúrgueres artesanais com blends de carnes frescas (nunca congeladas) de raças britânicas (como Angus), pães de fermentação natural (brioche, australiano e d'água) e molhos autorais desenvolvidos na casa. Inclusão estratégica de opções vegetarianas/veganas bem estruturadas e acompanhamentos padronizados (batatas rústicas crocantes).
+Preço: Adota-se a estratégia de precificação por valor percebido alinhada com o custo marginal (Markup). O preço de venda posiciona-se na média do mercado local (abaixo das boutiques artesanais e ligeiramente acima das franquias de fast-food), garantindo uma percepção de excelente custo-benefício e uma margem de contribuição saudável.
+Praça: Operação híbrida de canais. O canal físico conta com salão comercial localizado em via de fluxo visível, de fácil acesso e infraestrutura segura. O canal digital opera de forma integrada por meio de aplicativo próprio de pedidos (com programa de fidelidade integrado) e presença nos principais marketplaces (iFood, Rappi), cobrindo um raio de entrega eficiente.
+Promoção: Foco em estratégias de marketing de guerrilha digital e tráfego pago geolocalizado (Meta Ads e Google Ads) impactando o público no raio de 5 km nos horários que antecedem a abertura da casa. Produção de conteúdo visual de alta qualidade (estética food porn) para redes sociais e ativação de influenciadores locais para geração de prova social.
+Para estruturar a marca da Parrilla 58 no bairro do Taquaral e atrair o público-alvo, o plano de comunicação do negócio é dividido em fases de tempo bem definidas, unindo divulgações pagas e naturais. O planejamento engloba o mistério comercial que antecede a abertura, as ações para trazer clientes ao salão e a consolidação do restaurante a longo prazo.
+Fase de Pré-lançamento (15 a 30 dias antes da abertura):
+Nesse período anterior à inauguração, o objetivo central está em tornar a marca conhecida e atrair os primeiros contatos de clientes em um raio de cinco quilômetros do ponto comercial na Rua Aparecida, nº 58. Para isso, o restaurante realiza postagens de mistério na internet, publicando vídeos curtos em alta definição nas redes sociais para explorar o visual da montagem dos lanches e o preparo das carnes na brasa da parrilla argentina.
+O investimento em anúncios na internet é focado nos bairros Taquaral, Cambuí, Guanabara e Mansões Santo Antônio, selecionando pessoas que gostam de hambúrguer artesanal, gastronomia e churrasco. Alinhado a isso, uma página na internet direciona o público para um cadastro rápido via e-mail ou WhatsApp, garantindo aos primeiros quinhentos clientes um cupom digital exclusivo de entrega grátis no primeiro pedido pelo delivery ou uma porção de batatas rústicas na primeira visita ao salão. Encerrando os preparativos, a operação realiza um evento de pré-inauguração em formato de teste durante duas noites. O salão funcionará com metade da capacidade, recebendo familiares, fornecedores e quinze influenciadores de gastronomia de Campinas, gerando comentários iniciais na cidade e permitindo ajustes nos fluxos da cozinha antes da abertura oficial.
+Fase de Lançamento e Sustentação (1º ao 6º mês de funcionamento)
+Assim que o restaurante inicia as atividades, os esforços se concentram em transformar as visualizações da internet em vendas reais, ajudando a atingir o ponto de equilíbrio financeiro rápida e seguramente. Os anúncios pagos na internet passam a rodar em horários específicos, programados para aparecer nas telas dos celulares de quarta-feira a domingo, das 17h30 às 22h30, contendo botões que levam o cliente direto para o WhatsApp ou para o iFood nos momentos de maior fome.
+No salão, o restaurante estimula a divulgação natural dos próprios clientes sem gastar nada a mais por isso: são inseridos códigos de leitura (QR Codes) nos cardápios e displays de mesa. O cliente que tirar uma foto do seu lanche e postar na internet marcando o perfil oficial da hamburgueria ganha na hora uma porção de mini-churros artesanais ou dez por cento de desconto na conta. Para ajudar no faturamento, a equipe de cinco atendentes passa por treinamentos constantes para sugerir acompanhamentos, como queijo extra, carnes duplas, bebidas da casa ou sobremesas no momento do pedido, aumentando o valor gasto por cliente de maneira amigável.
+Fase de Longo Prazo e Sazonalidade (A partir do 6º mês)
+A partir do sexto mês, as ações buscam manter a taxa de retorno dos clientes acima de quarenta por cento e fixar a marca na rotina da região. Aproveitando o movimento de pessoas que frequentam a Lagoa do Taquaral, o estabelecimento cria um calendário de eventos integrado às datas comemorativas de Campinas.
+Em maio, o Dia Mundial do Hambúrguer conta com um lanche especial de edição limitada e entrega de copos colecionáveis da marca. Nos meses de frio, em junho e julho, o cardápio ganha opções de caldos e hambúrgueres com queijos derretidos quentes, combinando com vinhos e cervejas escuras de produtores locais. Em outubro, a casa monta combos promocionais voltados para as famílias que usam o Parque Portugal para o lazer nos fins de semana. Por fim, a consolidação do negócio ocorre por meio de parcerias com os novos escritórios e prédios comerciais do Taquaral, oferecendo cartões de benefícios com dez por cento de desconto fixo no almoço executivo de segunda a sexta-feira, garantindo o movimento das mesas nos horários em que o salão costuma ser mais tranquilo.
+2.5 Análise SWOT
+A estruturação do planejamento estratégico da Parrilla 58 passa pela aplicação da matriz analítica SWOT, permitindo uma avaliação precisa por meio do cruzamento entre as forças e fraquezas operacionais internas (fatores controláveis) e as oportunidades e ameaças do mercado externo de Campinas (fatores não controláveis). Essa avaliação serve de base para se tomar as decisões, reduzindo os riscos de implantação e aproveitando ao máximo o potencial de clientes da região do Taquaral.
+Tabela 4: Análise SWOT
+<LINK:>
+Fonte: Dados do projeto, adaptados da matriz de Wright, Kroll e Parnell (2015)
+Para que a avaliação não seja limitada a uma listagem simples de dados, a administração da Parrilla 58 adota quatro direcionamentos estratégicos baseados na tabela SWOT:
+Estratégia de Ofensiva (Forças X Oportunidades): A empresa utiliza a localização na Rua Aparecida e o recuo de vagas próprias (F2) para atrair o fluxo de famílias de bom poder aquisitivo (O1) que frequentam o Parque Portugal nos finais de semana, promovendo o hambúrguer defumado na brasa (F1) como a principal opção gastronômica pós-lazer.
+Estratégia de Confronto (Forças X Ameaças): Para combater a forte concorrência de grandes redes (A1), a Parrilla 58 usa o seu processo de preparo em parrilla (F1) e a produção artesanal livre de conservantes (F4) para evidenciar a superioridade de seu produto frente aos hambúrgueres industriais processados e cozidos em chapas elétricas automáticas pelos concorrentes.
+Estratégia de Reforço (Fraquezas X Oportunidades): Para resolver o desconhecimento inicial da marca (D1), o setor de comunicação utiliza o forte apelo visual do preparo de alimentos na brasa da parrilla (D3) para alimentar campanhas direcionadas de anúncios nas redes sociais, focando diretamente o público que trabalha na região (O2) para consolidar a ocupação do salão e alavancar as entregas em domicílio (O4).
+Estratégia de Defesa (Fraquezas X Ameaças): Para proteger o negócio contra a flutuação do preço da carne (A2) e a validade curta dos insumos frescos (D4), os sócios responsáveis por Finanças e Suprimentos (F3) trabalham com um estoque de segurança calculado com base em contratos com duas opções de fornecedores, fixando preços com parceiros selecionados para manter o Custo de Mercadoria Vendida (CMV) alvo travado em 32%.
+3. INVESTIMENTOS
+3.1. Equipamentos, utensílios e mobiliário
+A infraestrutura operacional da hamburgueria é montada com equipamentos industriais de ótimo rendimento, utensílios adequados e móveis confortáveis que combinam com a proposta rústico-minimalista. Essa escolha garante a eficiência na produção das comidas e o atendimento adequado para as quarenta pessoas sentadas no salão, conforme detalhado no planejamento de investimentos a seguir.
+Tabela 5: Equipamentos, utensílios e mobiliário:
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026)
+3.2. Reforma, arquitetura, fachada e decoração
+A partir da escolha do imóvel na Rua Aparecida, nº 58, no Taquaral, são executadas as reformas de estrutura com base na proposta da hamburgueria. O planejamento da arquitetura e o design rústico-minimalista aproveitam os espaços com base nas fotos e plantas reais, garantindo uma redução de até quarenta por cento no investimento para a obra através de compras e orçamentos bem planejados.
+A tabela abaixo mostra os investimentos para a reforma, incluindo a fachada, as adaptações da cozinha e a disposição do salão para quarenta pessoas.
+Tabela 6: Investimento em Reforma, Arquitetura e Decoração
+<LINK:>
+Fonte: Dados do projeto, com base nas projeções de custos pré-operacionais (2026)
+3.3. Despesas de Implantação
+Para assegurar a regularidade jurídica e o funcionamento legal da Parrilla 58 na cidade de Campinas - SP, é realizada uma verificação detalhada junto à página da Junta Comercial do Estado de São Paulo (JUCESP) e aos órgãos municipais. Todo esse mapeamento de registros, taxas obrigatórias e documentações iniciais conta com o suporte técnico e validação do escritório de contabilidade externa contratado, o qual também fica responsável por cuidar da futura folha de pagamento e das obrigações fiscais do Simples Nacional.
+Os valores investidos para a formalização legal do negócio, divididos entre os custos de abertura, licenças municipais ou sanitárias e a implantação tecnológica inicial, estão consolidados na tabela abaixo:
+Tabela 7: Custos de Registro, Licenciamento e Softwares de Implantação
+<LINK:>
+Fonte: Dados do projeto, com base nas projeções de custos pré-operacionais (2026)
+4. ANÁLISE DE CUSTOS
+4.1. Criação das fichas técnicas do cardápio com estratégia de precificação
+As fichas técnicas são utilizadas para garantir a padronização das receitas na parrilla e o controle rigoroso do Custo de Mercadoria Vendida (CMV). A partir desses dados, os preços de venda são definidos por meio do método de Markup, integrando os custos operacionais, os impostos e a margem de lucro desejada para manter a competitividade e a rentabilidade do negócio em Campinas.
+Tabela 8: Fichas técnicas de insumos secundários, porções e lanches.
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026)
+4.2. Matérias-primas(estoque inicial mensal)
+O estoque inicial mensal é calculado com base na projeção de vendas e nos prazos de entrega dos fornecedores selecionados de Campinas e região. As compras iniciais de carnes, pães e hortifrúti são controladas rigorosamente para garantir o abastecimento da cozinha, evitar o dinheiro parado no estoque e assegurar o frescor dos insumos artesanais utilizados na operação diária da hamburgueria.
+Tabela 9: Estoque inicial
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026).
+4.3. Despesas pré-operacionais
+As despesas pré-operacionais envolvem todos os investimentos financeiros realizados antes da abertura oficial da hamburgueria, englobando os custos de abertura jurídica, licenças obrigatórias, sistemas de gestão, reformas estruturais e marketing de lançamento. Esses valores são organizados e acompanhados de perto para garantir que a transição entre a fase de obras e o início das atividades ocorra com total segurança e controle do caixa.
+Tabela 10: Custos pré-operacionais.
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026).
+4.4. Custo fixo
+Os custos fixos envolvem todas as despesas operacionais recorrentes que não mudam de acordo com o volume de hambúrgueres vendidos, englobando a folha de pagamento da equipe, encargos trabalhistas, o aluguel do imóvel no Taquaral e os contratos de serviços essenciais. Esses valores são acompanhados de perto para estabelecer o ponto de equilíbrio financeiro e garantir o controle do fluxo de caixa mensal da empresa.
+Tabela 11: Custos fixos.
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026).
+4.5. Custo variável
+Os custos variáveis abrangem todas as despesas que mudam de acordo com o volume de vendas e o faturamento bruto mensal da hamburgueria, incluindo os insumos das fichas técnicas, os impostos do regime Simples Nacional e as taxas de cartões e de plataformas de entrega. O acompanhamento dessas despesas é fundamental para calcular a margem de contribuição de cada produto e garantir a rentabilidade projetada para o negócio.
+Tabela 12: Custos variáveis.
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026).
+4.6. Capital de giro
+O capital de giro é formado pelo dinheiro necessário para garantir o andamento e a continuidade das operações da hamburgueria, permitindo a compra dos estoques, o pagamento de fornecedores e das despesas regulares até o recebimento das vendas do salão e do delivery. Com base nos custos estimados nos tópicos anteriores do projeto, a previsão é calculada a partir do custo fixo mensal multiplicado por uma reserva técnica de três meses, garantindo o capital necessário durante o período de estabilização do negócio.
+O total de capital de giro necessário é somado ao total do investimento fixo (equipamentos, utensílios, mobiliário, reformas e despesas iniciais) para estipular a condição financeira final do empreendimento. Essa organização garante que o caixa do dia a dia permaneça protegido contra mudanças de mercado e atrasos em pagamentos, estabelecendo uma folga financeira que afasta os riscos de falta de dinheiro em caixa antes que a empresa atinja o seu ponto de equilíbrio estável.
+5. PROJEÇÃO DE VENDAS
+A estratégia de previsão de receitas da Parrilla 58 é calculada com base na capacidade física do imóvel localizado na Rua Aparecida, nº 58, no bairro Taquaral, em Campinas, São Paulo. O estabelecimento conta com quarenta assentos confortáveis e atua de forma combinada, atendendo no salão e por entrega, de quarta-feira a domingo. Para o salão, o planejamento considera uma taxa de giro média de duas vezes e meia por assento nos horários de maior movimento à noite e nos finais de semana, totalizando um potencial de atendimento presencial de até cem clientes por turno de funcionamento.
+As estimativas de faturamento para o primeiro ano de funcionamento são divididas em três cenários econômicos diferentes (pessimista, realista e otimista), levando em conta o tempo de crescimento do negócio, as campanhas de anúncios na internet com foco na região e o fluxo de pessoas atraídas pela proximidade com o Parque Portugal (Lagoa do Taquaral).
+5.1. Preços dos produtos (tabelas com margem de lucro – base Ficha técnica, simplificada – espelho do cardápio.
+A política de precificação da Parrilla 58 é estruturada pelo método de Markup sobre o Custo de Mercadoria Vendida (CMV), garantindo que todas as despesas variáveis (impostos do Simples Nacional e taxas de cartões ou aplicativos) e fixas sejam cobertas, assegurando a margem de lucro desejada entre doze e quinze por cento no planejamento estratégico.
+Abaixo, a tabela técnica mostra a formação de preços baseada no levantamento de custos das fichas técnicas, seguida pela lista de preços oficial do cardápio.
+Tabela 13: de Formação de Preços e Margem (Visão Técnica)
+<LINK:>
+Fonte: Dados do projeto, com base na metodologia de Markup descrita pelo SEBRAE (2025)
+5.2. Projeção de vendas mensais
+A projeção de vendas para o primeiro ano baseia-se na capacidade do salão (quarenta assentos) e no giro de duas vezes e meia por mesa de quarta-feira a domingo. O planejamento simula três cenários (pessimista, realista e otimista) para calcular o faturamento, volume de clientes e o valor médio gasto por pessoa.
+A variação das vendas ao longo dos doze meses reflete a sazonalidade local, as datas comemorativas e o impacto das campanhas de propaganda após a abertura. As justificativas das mudanças de porcentagem e os detalhes do primeiro mês — incluindo impostos, custos e margem — são apresentados a seguir.
+Tabela 14: Projeção de vendas meses 1 a 14
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026).
+5.3. Potencial Total de Vendas e Potencial Médio de Vendas
+A definição do potencial de vendas do empreendimento é estruturada com base na capacidade física instalada e nos limites operacionais da Parrilla 58. O estabelecimento conta com 10 mesas e uma capacidade fixa de 40 assentos. Operando em 2 turnos (almoço e jantar) com uma taxa de rotatividade de 2,0 vezes por mesa, o restaurante possui uma capacidade diária total de atendimento de 160 clientes por dia (10 mesas × 4 lugares × 2 períodos × 2 giros). Considerando o funcionamento regular de quarta-feira a domingo, a média mensal totaliza 21 dias operacionais.
+O Potencial Total de Clientes (PTC) máximo do estabelecimento é de 3.360 clientes por mês. Com base nas projeções financeiras consolidadas na tabela 16, o Ticket Médio de consumo estimado por cliente é de R$ 129,08.
+Para avaliar a viabilidade operacional e comercial do negócio sob diferentes dinâmicas de mercado, foram estabelecidos 3 cenários distintos com base no Potencial Médio de Ocupação (PMO):
+Cenário Mínimo Aceitável (Capacidade Mínima): Considera um PMO de 30,0%, representando o limite inferior para que a operação pague seus custos fixos e variáveis sem comprometer a saúde financeira do capital de giro. Nesse cenário, o Potencial Médio de Clientes (PMC) é de 1.008 pessoas por mês.
+Cenário Médio (Capacidade Realista): Baseado em um PMO de 57,5%, índice que se alinha à média histórica do mercado de alimentação fora do lar (que costuma oscilar entre 50% e 65%). O PMC atinge 1.932 clientes por mês.
+Cenário Máximo (Capacidade Máxima): Representa o teto técnico absoluto do restaurante, operando com 100,0% de ocupação e giro perfeito de mesas durante todos os dias do mês (PMC de 3.360 clientes).
+Abaixo, os dados consolidados são apresentados de forma comparativa:
+Tabela 15: PTV x PMO
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026).
+5.4. Ticket médio
+O Ticket Médio (ou Cupom Médio) representa o valor médio gasto por cada cliente ou por cada mesa (unidade de compra) a cada visita ao estabelecimento. Trata-se de um indicador essencial para o planejamento de faturamento e para a definição das metas de vendas da Parrilla 58, correlacionando diretamente o comportamento de consumo dos clientes com a capacidade produtiva do restaurante. Para o cálculo deste indicador, a metodologia aplicada considera a projeção de vendas para o cenário de Capacidade Média (Realista), que prevê o atendimento de 1.932 clientes por mês. Historicamente, o perfil de consumo no segmento de parrillas e restaurantes casual dining aponta uma média de 2,0 clientes por mesa/cupom. Isso significa que cada transação financeira (ou conta fechada) abrange, em média, duas pessoas. Dessa forma, o volume total de clientes convertidos em cupons fiscais resulta em cupons emitidos por mês. Dividindo o Potencial Médio de Vendas (PMV) pelo total de clientes projetados, obtém-se o gasto médio individual de Ticket Médio. Consequentemente, o valor médio de cada conta/mesa fechada. Os dados consolidados e a memória de cálculo do indicador estão detalhados na tabela a seguir:
+Tabela 16: Cálculo Tiket médio.
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026).
+Este valor de Ticket Médio por cliente foi estruturado considerando a composição esperada do mix de produtos da casa (entradas, cortes de carne nobres na parrilla, acompanhamentos tradicionais, bebidas e sobremesas), garantindo o equilíbrio necessário para cobrir os custos operacionais e viabilizar a margem de lucro projetada para o negócio.
+6. PROJEÇÃO FINANCEIRA
+A viabilidade econômica e financeira da Parrilla 58 foi estruturada por meio de projeções de receitas, custos e despesas para os primeiros meses de operação. Essas projeções baseiam-se em uma curva de maturação do negócio, estimando um crescimento gradual na ocupação do salão a partir do primeiro mês até a estabilização da operação no cenário de capacidade média.
+6.1. DRE Projetada - 12 meses
+O Demonstrativo do Resultado do Exercício (DRE) Projetado reflete a evolução financeira do restaurante ao longo do seu primeiro ano. Os valores de faturamento bruto acompanham a metodologia de metas e incrementos de consumo pós-abertura, enquanto os custos fixos, variáveis, impostos e o Custo das Mercadorias Vendidas (CMV) seguem os parâmetros técnicos definidos nas planilhas operacionais do empreendimento.
+Abaixo, apresenta-se a distribuição e evolução das contas da DRE ao longo dos 12 primeiros meses:
+Tabela 17: Demonstrativo de Resultado do Exercício (DRE) Projetado - 12 Meses
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026).
+Análise Crítica dos Resultados Projetados.
+Curva de Crescimento e Maturação: Observa-se que o faturamento bruto apresenta uma expansão consistente do 1º ao 12º mês, impulsionada pelas diretrizes metodológicas do projeto, que preveem reajustes na atração e fidelização de clientes (incrementos de consumo de 30% no segundo mês, 20% no terceiro e avanços progressivos nos meses subsequentes). 
+Ponto de Equilíbrio Operacional (P.E.): O Mês 8 foi identificado tecnicamente como o marco divisor em que o estabelecimento consolida seu Ponto de Equilíbrio pleno, operando com estabilidade e cobrindo integralmente as despesas fixas, custos variáveis e encargos associados ao volume de produção desse período.
+Composição dos Encargos: A linha de Encargos consolida os desembolsos relacionados aos custos fixos mensais (aluguel, folha de pagamento, pró-labore), custos variáveis (insumos de manutenção, taxas de cartão) e impostos (calculados sob a alíquota progressiva do Simples Nacional conforme a faixa de faturamento acumulada).
+6.2. Fluxo de caixa - 12 meses
+O fluxo de caixa funciona como um termômetro financeiro que registra detalhadamente toda a movimentação de dinheiro no negócio ao longo do tempo. Para compreender a real saúde financeira da empresa no primeiro ano de atividade, projetou-se uma estimativa mês a mês das receitas e despesas que passam pelo caixa.
+Nas entradas, considerou-se o faturamento bruto das vendas realizadas, englobando tanto os recebimentos feitos na hora (dinheiro, cartões de débito e PIX) quanto os valores parcelados no crédito que entram de forma programada a prazo. No primeiro mês de funcionamento, a expectativa de faturamento é mais modesta, estimada em R$19.623,07, fruto de um período inicial onde a marca ainda busca o seu espaço e a preferência dos clientes no mercado. Com o passar dos meses, as vendas apresentam um crescimento constante e expressivo, superando a marca de R$300.000,00 no oitavo mês e alcançando R$455.321,13 no encerramento do primeiro ano.
+Do lado das saídas, o caixa precisa suportar os pagamentos essenciais para manter as portas abertas. Isso inclui os custos fixos operacionais (como salários, aluguel, energia e água) e os custos variáveis que mudam conforme o movimento do restaurante (como os impostos do Simples Nacional calculados sobre o faturamento e a reposição de insumos representada pelo Custo de Mercadoria Vendida). Além disso, foram contabilizados os investimentos estruturais e operacionais necessários para a montagem inicial do espaço.
+Ao confrontar o que entra e o que sai, o saldo mensal revela o resultado isolado de cada período. No início do negócio, devido ao peso dos investimentos de implantação e ao faturamento ainda baixo, o saldo do primeiro mês fecha negativo em R$124.689,46. No entanto, à medida que a operação ganha tração e atrai mais clientes, a situação se inverte de forma sustentável.
+O saldo acumulado, que soma os resultados parciais mês após mês, mostra essa evolução com clareza. O ponto de virada financeiro acontece exatamente no oitavo mês de operação, momento em que o negócio atinge o seu ponto de equilíbrio operacional. A partir desse marco, o saldo mensal se estabiliza de maneira positiva, gerando lucros reais e preparando a empresa para iniciar, a partir do décimo quarto mês, o retorno do capital total que foi investido pelos sócios no projeto.
+Tabela 18: Faturamento estimado para os primeiros 14 meses.
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026).
+6.3. Indicadores de viabilidade
+Para concluir o planejamento financeiro e dar total segurança sobre o investimento, calculou-se os indicadores de viabilidade econômica do negócio. Esses números traduzem o potencial do restaurante em respostas diretas sobre o tempo de retorno e o valor financeiro real que o projeto é capaz de gerar.
+O primeiro indicador analisado foi o Payback (Prazo de Retorno sobre o Investimento), apresentado detalhadamente na Tabela 18. Com base em um investimento real total de R$571.274,11 e nos lucros crescentes da operação, o prazo estimado para recuperar integralmente todo o capital investido na abertura da empresa é de 4 meses após o período de maturação. Isso demonstra uma velocidade de retorno altamente positiva para o setor de gastronomia.
+Para medir a rentabilidade e a valorização desse capital ao longo do tempo, calculou-se a Taxa Interna de Retorno (TIR). Diante de um lucro acumulado expressivo de R$3.966.832,39 na fase de crescimento e um saldo financeiro final de R$3.395.558,28, a TIR do projeto consolidou-se em um percentual ao ano extremamente elevado. Essa taxa comprova a alta eficiência operacional da empresa, mostrando que o negócio rende muito mais do que qualquer aplicação financeira tradicional de renda fixa no mercado atual.
+Complementando essa análise, o Valor Presente Líquido (VPL) trouxe todos os fluxos de caixa futuros projetados para valores de hoje, descontando o custo do capital. Como o restaurante apresenta uma excelente média de lucro mensal após atingir o Potencial Médio de Vendas (PMV), fixada em R$405.488,74, o resultado final do VPL gerou um saldo em reais (R$) amplamente positivo. Na prática, um VPL maior do que zero é a confirmação definitiva de que o negócio é viável, pois indica que a operação pagará todos os custos, recuperará o investimento inicial e ainda criará um patrimônio financeiro excedente substancial.
+Por fim, o Retorno sobre o Investimento (ROI) consolidou a viabilidade do restaurante, evidenciando uma forte capacidade de multiplicação de capital. Com custos pré-operacionais controlados e geração de caixa sólida desde o oitavo mês — momento em que o ponto de equilíbrio é atingido —, os indicadores econômicos asseguram que o restaurante está estruturado como uma oportunidade de mercado segura, rentável e sustentável.
+Tabela 19: Cálculo de Retorno Sobre o Investimento (ROI)
+<LINK:>
+Fonte: Dados do projeto, adaptados de modelo fornecido pelo IGA (2026).
+7. POP E MANUAL DE BOAS PRÁTICAS
+O Manual de Boas Práticas e os Procedimentos Operacionais Padronizados (POPs) são documentos obrigatórios e essenciais para garantir a segurança alimentar, assegurando que todas as etapas de manipulação ocorram sob rigoroso controle higiênico-sanitário. Eles funcionam como um guia prático para o cotidiano do restaurante, padronizando as tarefas e evitando contaminações de qualquer natureza.
+7.1. POPs obrigatórios
+Os POPs são instruções detalhadas e ilustradas que descrevem exatamente como realizar as operações rotineiras de limpeza e segurança. No estabelecimento, foram estruturados quatro procedimentos obrigatórios fundamentais.
+• POP 1 Higienização de instalações, equipamentos e móveis.
+Este procedimento determina como deve ser feita a limpeza do ambiente físico e dos instrumentos de trabalho. A frequência varia conforme o uso: pisos, bancadas de manipulação e lixeiras são higienizados diariamente ou sempre que houver necessidade; paredes, portas e janelas são lavadas semanalmente; e tetos e luminárias passam por limpeza mensal. Os produtos utilizados limitam-se a detergentes neutros para a remoção de gorduras e soluções cloradas ou álcool 70% para a desinfecção. O método adotado consiste na retirada do excesso de sujeira, aplicação do detergente com ação mecânica (esfregar), enxágue abundante e aplicação do sanitizante, deixando a superfície secar naturalmente para garantir a eficácia do produto.
+• POP 2 Controle integrado de vetores e pragas urbanas.
+O objetivo deste documento é manter insetos e roedores totalmente afastados do fluxo de alimentos. As medidas preventivas incluem o uso de telas milimétricas nas janelas, instalação de cortinas de ar nas portas de acesso e vedação de ralos e frestas nas paredes. O cronograma de desinsetização e desratização ocorre de forma semestral, podendo ser antecipado caso seja detectado qualquer sinal de praga. O serviço é obrigatoriamente realizado por uma empresa especializada e credenciada nos órgãos ambientais e de saúde, que emite um certificado de garantia e um laudo técnico contendo os produtos químicos aplicados.
+• POP 3 Higienização do reservatório de água.
+Este procedimento assegura a qualidade da água utilizada tanto na preparação dos pratos quanto no consumo direto. A higienização da caixa-d'água ocorre com frequência semestral. O método exige o esvaziamento quase total do reservatório, seguido pela escovação das paredes e do fundo com o uso apenas de escovas de cerdas plásticas (evitando o uso de sabão ou detergente para não contaminar a água). Após o enxágue, aplica-se uma solução de água sanitária para desinfecção por contato. Para garantir que a água esteja totalmente potável e segura para o uso, realiza-se anualmente uma análise microbiológica e físico-química da água coletada diretamente nas torneiras, enviando as amostras para um laboratório especializado.
+• POP 4 Higiene e saúde dos manipuladores.
+O foco deste procedimento é a conduta da equipe de cozinha para evitar a contaminação direta dos alimentos. A lavagem das mãos é obrigatória a cada mudança de tarefa, após o uso do banheiro, ao tossir, espirrar ou manipular lixo, utilizando sabonete líquido antisséptico e secagem com papel-toalha não reciclado. O uniforme deve ser completo, de cor clara, trocado diariamente e utilizado exclusivamente nas dependências do restaurante. Não é permitido o uso de adornos (como anéis, pulseiras e relógios) e os cabelos devem ser mantidos totalmente presos por redes ou toucas. Em relação à saúde, é estabelecido o afastamento imediato de qualquer funcionário que apresente sintomas de infecções respiratórias, lesões nas mãos ou problemas gastrointestinais, retornando às atividades somente após liberação médica.
+7.2. Manual de Boas Práticas - RDC 216
+O Manual de Boas Práticas consolida a rotina operacional do restaurante para assegurar que as normas da RDC 216 da ANVISA sejam cumpridas em sua totalidade. Ele descreve detalhadamente o funcionamento do estabelecimento, desde a estrutura física até o descarte final do lixo, garantindo que o alimento seja protegido de ponta a ponta.
+Fluxo unidirecional e layout da cozinha: A cozinha foi planejada seguindo o conceito de fluxo unidirecional, também conhecido como linha de produção “sem cruzamento”. O layout foi desenhado para que os insumos brutos entrem por um acesso específico (recebimento e pré-preparo) e sigam sempre em frente, passando pela área de cocção (fogões e fornos) até chegar à zona de finalização e distribuição aos clientes. As louças e utensílios sujos retornam por um fluxo isolado diretamente para a área de lavagem, sem nunca cruzar com os pratos que estão prontos para o serviço. Esse desenho físico impede a chamada contaminação cruzada, onde um alimento cru ou uma superfície suja entra em contato com o produto finalizado.
+Controle de tempo e temperatura: O controle rigoroso da temperatura e do tempo de exposição dos alimentos é a principal barreira contra a multiplicação de microrganismos. Esse monitoramento acontece em quatro momentos fundamentais:
+Recebimento: No momento em que os fornecedores entregam as mercadorias, a temperatura dos produtos perecíveis é medida com termômetro de espeto ou infravermelho. Alimentos congelados devem estar abaixo de -18°C e os resfriados devem seguir as recomendações do fabricante (geralmente entre 4°C e 10°C), caso contrário, a carga é rejeitada.
+Armazenamento: As câmaras e geladeiras são checadas diariamente por meio de planilhas de controle. Os alimentos resfriados são mantidos em temperaturas de até 4°C e os congelados permanecem abaixo de -18°C. O tempo de permanência respeita rigorosamente a validade dos produtos e o sistema PVPS (Primeiro que Vence, Primeiro que Sai).
+Cocção: Durante o preparo térmico, garante-se que todos os alimentos atinjam uma temperatura interna mínima de 74°C no seu centro geométrico, assegurando a destruição de bactérias patogênicas.
+Distribuição: No momento do serviço, os pratos quentes são mantidos em balcões térmicos (pass-through ou buffet) que garantem uma temperatura sempre superior a 60°C por, no máximo, 6 horas. Caso o estabelecimento trabalhe com preparações frias, estas permanecem sob refrigeração abaixo de 10°C por até 4 horas.
+Gestão de resíduos: O lixo gerado na operação é tratado com foco no isolamento sanitário e na sustentabilidade. Na área de manipulação e cozinha, utilizam-se exclusivamente lixeiras com tampas acionadas por pedal, evitando qualquer contato manual dos cozinheiros com as superfícies de descarte. Elas são revestidas com sacos plásticos resistentes e identificados.
+A coleta interna é realizada de forma frequente, ocorrendo sempre após o término de cada turno de trabalho ou assim que os recipientes atingirem três quartos da sua capacidade total, impedindo o acúmulo e o surgimento de odores atrativos para pragas. O lixo retirado é levado imediatamente para um abrigo externo isolado até a coleta pública municipal.
+Em relação ao óleo de fritura usado, este nunca é descartado na rede de esgoto. O resíduo é filtrado, armazenado em bombonas plásticas fechadas e coletado periodicamente por uma empresa parceira especializada e licenciada, que realiza a reciclagem do material para a produção de biodiesel ou sabão, emitindo o respectivo comprovante de destinação ecológica.
+8. CONCLUSÃO
+[FALTA FAZER XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX 
+• Parecer de viabilidade: viável/inviável + justificativa com dados
+• Principais riscos mapeados + plano de mitigação
+• Contribuição acadêmica: o que aprendeu fazendo o TIF
+• Próximos passos pós-TIF se fosse implantar
+9. REFERÊNCIAS BIBLIOGRÁFICAS
+UNIVERSIDADE ESTADUAL DE CAMPINAS. Núcleo de Estudos e Pesquisas em Alimentação. Tabela brasileira de composição de alimentos: TACO. 4. ed. rev. e ampl. Campinas: NEPA-UNICAMP, 2011. 161 p. Disponível em: https://cfn.org.br/wp-content/uploads/2017/03/taco_4_edicao_ampliada_e_revisada.pdf. Acesso em: 9 jun. 2026.
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. ABNT NBR 6023: informação e documentação: referências: elaboração. Rio de Janeiro: ABNT, 2018. Disponível em: https://funesa.se.gov.br/wp-content/uploads/2024/01/ABNT-NBR-6023-Referencias-Bibliograficas.pdf. Acesso em: 1 jun. 2026.
+PORTAL DO FOODSERVICE. Análise de canais: salão versus delivery no mercado brasileiro. Rio de Janeiro, v. 14, n. 2, p. 45-58, 1 jun. 2026.
+BRASIL. Ministério da Saúde. Agência Nacional de Vigilância Sanitária (ANVISA). Resolução RDC nº 216, de 15 de setembro de 2004. Dispõe sobre Regulamento Técnico de Boas Práticas para Serviços de Alimentação. Brasília, DF: ANVISA, 2004. (Base legal para os investimentos estruturais de reforma da cozinha).  Disponível em: https://www.saude.al.gov.br/wp-content/uploads/2020/06/RDC-Nº-216-ANVISA-Agência-Nacional-de-Vigilância-Sanitária.pdf. Acesso em: 1 jun. 2026.
+SÃO PAULO (Estado). Secretaria da Saúde. Portaria CVS nº 5, de 09 de abril de 2013. Regulamento técnico sobre vigilância sanitária de alimentos. São Paulo: Centro de Vigilância Sanitária, 2013. (Diretriz estadual complementar para controle de temperaturas e POPs).  Disponível em: http://www.cvs.saude.sp.gov.br/zip/E_PT-CVS-05_090413.pdf e https://www.legisweb.com.br/legislacao/?id=253540. Acesso em: 1 jun. 2026.
+CHIAVENATO, Idalberto. Diretrizes para a elaboração de planos de negócios bem-sucedidos. 4. ed. São Paulo: Atlas, 2022. (Base para validação do parecer de viabilidade).  Parcialmente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+WRIGHT, Peter L.; KROLL, Mark J.; PARNELL, John A. Gerenciamento estratégico. Tradução de Celso A. Rimoli. São Paulo: Atlas, 2015. Disponível em: https://educapes.capes.gov.br/bitstream/capes/432351/1/E-book-Inovacao-Gestão-Estratégica-e-Controladoria-2.pdf. Acesso em: 1 jun. 2026.
+SERVIÇO BRASILEIRO DE APOIO ÀS MICRO E PEQUENAS EMPRESAS (SEBRAE). Guia prático de precificação para os pequenos negócios. Brasília: SEBRAE, [s.d.]. Disponível em: https://bibliotecas.sebrae.com.br/chronus/ARQUIVOS_CHRONUS/bds/bds.nsf/45ee582085782cbc0f452cce55d360d4/$File/19655.pdf. Acesso em: 1 jun. 2026.
+Trabalho Acadêmico: Formação de preço de venda para produtos de um MEI do ramo alimentício (UFU, 2021). Disponível em: https://repositorio.ufu.br/bitstream/123456789/36931/1/FormaçãoPreçoVenda.pdf. Acesso em: 1 jun. 2026.
+Guias, Ideias de Negócios e Artigos de Gestão do SEBRAE (Ex: Como montar uma hamburgueria, Como Elaborar um Plano de Marketing, O capital de giro, Como prever vendas e Viabilidade financeira): Link para buscar e baixar: SEBRAE - Portal de Ideias de Negócios e Manuais
+Relatório Setorial de Alimentação Fora do Lar (ANR / Galunion): Link para baixar o relatório: Associação Nacional de Restaurantes (ANR)
+Tendências do Foodservice (Galunion): Link para baixar: Galunion Consultoria
+SILVA, Junior, Eneo Alves da. Manual de Controle Higiênico-Sanitário em Serviços de Alimentação. 8. ed. São Paulo: Varela, 2018. (Referência acadêmica e prática para elaboração de layouts e fluxos de cozinha).  Parciamente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+DÓRIA, Carlos Alberto. A formação da culinária profissional e o mercado de foodservice. São Paulo: Senac, 2019. (Referência teórica para a análise da experiência acadêmica e mercado).  Parcialmente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+PEREIRA, M. A.; NUNES, R. F. Formação de preço de venda para produtos de um microempreendedor individual do ramo alimentício. Uberlândia: UFU, 2021. Disponível em: . Acesso em: 1 jun. 2026.
+ASSOCIAÇÃO NACIONAL DE RESTAURANTES (ANR); GALUNION. Relatório Setorial de Alimentação Fora do Lar. São Paulo: ANR, 2025. Disponível em: https://anrbrasil.org.br. Acesso em: 1 jun. 2026.
+KOTLER, Philip; KELLER, Kevin Lane. Administração de Marketing. 15. ed. São Paulo: Pearson Education do Brasil, 2018.  Parcialmente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+ZANDONADI, Renata Puppin et al. Análise de perigos e pontos críticos de controle em hamburguerias e serviços de fast-food. Revista de Nutrição e Vigilância Sanitária, v. 11, n. 3, p. 112-125, abr. 2025.  Disponível em: https://www.google.com/search?q=https://scholar.google.com.br/. Acesso em: 1 jun. 2026.
+SERVIÇO BRASILEIRO DE APOIO ÀS MICRO E PEQUENAS EMPRESAS (SEBRAE). O papel da gestão estratégica no sucesso de novos restaurantes. Brasília: SEBRAE, 2024. Disponível em: https://www.sebrae.com.br. Acesso em: 1 jun. 2026.
+SERVIÇO BRASILEIRO DE APOIO ÀS MICRO E PEQUENAS EMPRESAS (SEBRAE). Como Elaborar um Plano de Marketing. Brasília: SEBRAE, 2023. (Série Como Elaborar). Disponível em: https://www.sebrae.com.br. Acesso em: 1 jun. 2026.
+SERVIÇO BRASILEIRO DE APOIO ÀS MICRO E PEQUENAS EMPRESAS (SEBRAE). Como montar uma hamburgueria. Brasília: SEBRAE, 2024. (Ideias de Negócios). Disponível em: https://www.sebrae.com.br. Acesso em: 1 jun. 2026.
+SERVIÇO BRASILEIRO DE APOIO ÀS MICRO E PEQUENAS EMPRESAS (SEBRAE). O capital de giro: o que é, como calcular e sua importância. Brasília: SEBRAE, 2023. Disponível em: https://www.sebrae.com.br. Acesso em: 1 jun. 2026.
+SERVIÇO BRASILEIRO DE APOIO ÀS MICRO E PEQUENAS EMPRESAS (SEBRAE). Como prever as vendas do seu negócio. Brasília: SEBRAE, 2024. Disponível em: https://www.sebrae.com.br. Acesso em: 1 jun. 2026.
+SERVIÇO BRASILEIRO DE APOIO ÀS MICRO E PEQUENAS EMPRESAS (SEBRAE). Como calcular a viabilidade financeira do seu projeto. Brasília: SEBRAE, 2025. Disponível em: https://www.sebrae.com.br. Acesso em: 1 jun. 2026.
+LOVELOCK, Christopher; WIRTZ, Jochen. Marketing de Serviços: pessoas, tecnologia e estratégia. 8. ed. São Paulo: Pearson, 2020. (Referência para as considerações finais sobre entrega de valor e experiência).  Parciamente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+WRIGHT, Peter; KROLL, Mark J.; PARNELL, John. Gerenciamento Estratégico: Conceitos. São Paulo: Atlas, 2015. (Referência teórica para Análise SWOT e Vantagem Competitiva). Parciamente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+CHIAVENATO, Idalberto. Empreendedorismo: dando asas ao espírito empreendedor. 5. ed. São Paulo: Atlas, 2021. (Metodologia de análise de ativos fixos e tangíveis). Parciamente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+TEIXEIRA, Suzana Maria de Oliveira et al. Administração de Serviços de Alimentação: uma abordagem prática. 5. ed. São Paulo: Blucher, 2020. (Referência técnica para dimensionamento de equipamentos e utensílios industriais). Parciamente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+CORNELISSEN, Fabiano. Gestão de Custos em Restaurantes: foco na sobrevivência e lucratividade. 3. ed. Belo Horizonte: Edição do Autor, 2021. (Base para formulação dos CMVs e metas de Markup). Parciamente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+MARTINS, Eliseu. Contabilidade de Custos. 11. ed. São Paulo: Atlas, 2018. (Referência teórica estrutural para divisão de custos fixos e variáveis). Parciamente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+SANTOS, José Luiz dos; SCHMIDT, Paulo; PINHEIRO, Bruno. Fundamentos de Contabilidade de Custos. São Paulo: Atlas, 2020. Parciamente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+ASSOALHO, Marcos; GALUNION. Tendências do Foodservice: o comportamento dos canais de venda e ticket médio. São Paulo: Galunion Consultoria, 2025. Disponível em: https://www.galunion.com.br/. Acesso em: 1 jun. 2026.
+KOTLER, Philip; ARMSTRONG, Gary. Princípios de Marketing. 17. ed. São Paulo: Pearson, 2019. (Base conceitual para projeção de cenários e elasticidade de preço). Parciamente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+ASSAF NETO, Alexandre. Estrutura e Análise de Demonstrações Financeiras: um enfoque contábil e financeiro. 12. ed. São Paulo: Atlas, 2021. (Base para estruturação de DRE e análise de margens). Parciamente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+GITMAN, Lawrence J.; ZUTTER, Chad J. Princípios de Administração Financeira. 14. ed. São Paulo: Pearson, 2017. (Referência teórica para modelagem de Ponto de Equilíbrio e Métricas de Payback). Parciamente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+PADOVEZE, Clóvis Luís. Controladoria Estratégica e Operacional. 3. ed. São Paulo: Cengage Learning, 2018. Parciamente disponível em: https://books.google.com.br/. Acesso em: 1 jun. 2026.
+10. ANEXO - PLANTA BAIXA
+[FALTA FAZER] XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX
+• Desenho técnico ou croqui com escala
+• Legenda: cozinha, salão, estoque, banheiros, bar, parrilla, expedição
+• Metragem total e de cada ambiente
+• Fluxo de produção indicado com setas.
+11. ANEXO FORA DA ENCADERNAÇÃO
+11.1. Cardápio trilíngue
+[FALTA FAZER] XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXXXX XXX
+• Mínimo 6 itens: burger, entrada, bebida, sobremesa
+• Descrição + preço em PT, EN, FR
+• Destaque de alérgenos
+</FMT_LINHA1_RECUO>
+</SECAO>
+
+
+
+
+<SECAO TESTE>
+<FMT_CENTRO>
+<IMAGEM:>
+<LINK:>
+</FMT_CENTRO>
+</SECAO>
